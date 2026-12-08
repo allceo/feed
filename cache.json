@@ -6,6 +6,66 @@
       "siteUrl": "https://www.appinn.com",
       "articles": [
         {
+          "id": "https://www.appinn.com/ffmpeg-rce-2612/",
+          "author": "青小蛙",
+          "description": "在 Telegram 里点了一下播放音频，Mac 的计算器运行了。 这是安全研究人员 Kirill Firsov 在 12 月 7 日放出的一段演示： 视频里，他打开 Telegram 的「已保存的消息」，点了一条音频的播放按钮。几秒后，左下角蹦出一个计算器。 弹个计算器有什么大不了？ 问题在于，点",
+          "link": "https://www.appinn.com/ffmpeg-rce-2612/",
+          "publishedOn": "2026-12-08T08:48:39.000Z",
+          "wordCount": 2426,
+          "title": "FFmpeg 漏洞让远程攻击具象化：点一下语音，运行了计算器｜已修复",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/ffmpeg-telegram-appinn-cover.jpg"
+        },
+        {
+          "id": "https://www.appinn.com/ulet-office/",
+          "author": "青小蛙",
+          "description": "一款办公软件，文档、表格、PPT、PDF 和 Markdown 都能处理，支持 Windows 和 Mac，终身版只要 19.9 元，而且没有广告，你会愿意试试吗？ 这款软件叫 Ulet Office，像 Office 和 WPS 的办公功能都有，界面和操作方式也比较熟悉。 不用在不同办公软件之间频",
+          "link": "https://www.appinn.com/ulet-office/",
+          "publishedOn": "2026-12-08T03:24:17.000Z",
+          "wordCount": 2434,
+          "title": "除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/UletE4BA94E59088E4B880E58A9EE585ACE8BDAFE4BBB6E5AEA3E4BCA0E6A8AAE5B985.jpg"
+        },
+        {
+          "id": "https://www.appinn.com/teamviewer-cve-2026-125690/",
+          "author": "青小蛙",
+          "description": "电脑上装了 TeamViewer 的同学，先看看版本。12 月 7 日，TeamViewer 公布了一条可导致远程代码执行的漏洞链，编号 CVE-2026-125690，CVSS 3.1 评分 10.0，满分。 如果中招，攻击者无需事先取得权限，也不需要用户点「允许」，就可以通过网络在受影响的设备上",
+          "link": "https://www.appinn.com/teamviewer-cve-2026-125690/",
+          "publishedOn": "2026-12-07T13:49:59.000Z",
+          "wordCount": 2435,
+          "title": "TeamViewer 曝出 10 分漏洞，可远程执行代码，桌面版请更新到 15.84.7",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/teamviewer-cve-2026-125690.jpg"
+        },
+        {
+          "id": "https://www.appinn.com/dew-browser/",
+          "author": "青小蛙",
+          "description": "2026 年 12 月 22 日，Arc 浏览器将正式关闭。 这款被用户冠以营销浏览器，但又有许多用户舍不得其功能的争议产品，又迎来了新替代品。 感谢 @yfzhe 的推荐。 Dew 浏览器 由前 SigmaOS 联合创始人开发的全新浏览器 Dew，赶在 Arc 关闭之前发布了。它拥有类似 Arc",
+          "link": "https://www.appinn.com/dew-browser/",
+          "publishedOn": "2026-12-07T09:24:08.000Z",
+          "wordCount": 2522,
+          "title": "又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/ArcE585B3E997AD-DewE799BBE59CBA.jpg"
+        },
+        {
+          "id": "https://www.appinn.com/bilibili-sponsorblock-bilijump-ai-shutdown/",
+          "author": "青小蛙",
+          "description": "近日，B 站两款可以自动跳过 UP 主恰饭广告的开源浏览器扩展，相继因合规问题删库、下架： 两款工具分别采用用户众包和 AI 自动识别的方式，实现了同一个功能：自动跳过 UP 主植入视频中的商业广告。 B 站空降助手（BilibiliSponsorBlock） 小众软件介绍过这款插件：Bilibil",
+          "link": "https://www.appinn.com/bilibili-sponsorblock-bilijump-ai-shutdown/",
+          "publishedOn": "2026-12-07T08:32:50.000Z",
+          "wordCount": 2496,
+          "title": "B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/BE7AB99E68F92E4BBB6E585B3E5819CE696B0E997BBE68F92E794BB.jpg"
+        },
+        {
+          "id": "https://www.appinn.com/peanuts-native/",
+          "author": "青小蛙",
+          "description": "在 S2Arm – 在安卓手机上，原生运行 Switch 游戏的评论中，L 同学推荐了另外一个项目：Peanuts Native，最大区别就是无需电脑，直接在手机上将 Switch 游戏转换成 Android 应用。@Appinn 昨天，小众软件介绍了可以在安卓、iOS、macOS 上原生运行 Sw",
+          "link": "https://www.appinn.com/peanuts-native/",
+          "publishedOn": "2026-12-07T07:52:24.000Z",
+          "wordCount": 2819,
+          "title": "Peanuts Native – 将 Switch 游戏转换成 Android 应用，无需电脑，已适配 153 款游戏",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/E88AB1E7949FE58E9FE7949FE5AE89E58D93E79585E78EA9SwitchE6B8B8E6888F.jpg"
+        },
+        {
           "id": "https://www.appinn.com/openssh-post-quantum-mldsa87/",
           "author": "青小蛙",
           "description": "后量子算法的普及，终于动起来了。 12 月 5 日，OpenSSH 在最近的开发版本代码提交中新增了一种更高安全等级的后量子混合数字签名算法：ML-DSA-87 + ECDSA P-384，以及对应的 SSH 证书类型。 前几天，青小蛙刚刚介绍了如何在 macOS、Windows 中为 SSH 连接",
@@ -177,6 +237,156 @@
       "feedUrl": "http://www.woshipm.com/feed",
       "siteUrl": "https://www.woshipm.com",
       "articles": [
+        {
+          "id": "https://www.woshipm.com/?p=6507119",
+          "author": "DK",
+          "description": "当AI从提示词工程进化到Agent，产品经理的核心价值不再是调模型，而是定义边界。作者用53轮迭代、10.6万字日志，亲手打造了一个B站弹幕助手，通过“三道闸”设计让AI学会“该闭嘴时闭嘴”。本文不仅复盘了从技术验证到体验打磨的全过程，更分享了AI应用层PM如何用分层策略将不确定性包装成可控，以及如何验收AI的产出。\n\nAI 在我脑海里，一直都是复联里面 JARVIS 的那种形象，只要 Tony 说一句话，JARVIS 就开始响应，摆弄机械臂，协调各种设备，完成工作。\n23 年开始，AI 进入对话提示词工程，编辑、运营可以用它们来生成质量不错的文案，网文写手可以用它来快速完成文章写作，甚至拼多多等平台上，出现了很多提示词模板的商品，从应用到这个技术的末端的销售，大家都说，AI 时代来临了。\n24 年，低代码工作流工具开始流行，将程序这种流程化的思维，从一种代码微观，带入到一线生产的宏观流程，通过预定的流程，让程序和 AI 完成指定工作，整理文件、做报表、信息同步等等。\n来到 25 年，Agent 进入大众视野，开始应用到生成中。26 年 3 月，腾讯开始大面积铺开对 Agent 的应用，自动化进一步升级，只要交给 Agent 一个预定的目标，它就可以根据多种情况达成工作任务。\nAI 的能力在哪里，AI 是否真的会取代人类，我不知道，但是我做了一个微型的 Agent——一个 B 站弹幕助手。\nB站弹幕助手——它是什么\n我们都知道，工具产生和使用，要么从日常生活、社交中来，要么诞生于工作生产中。在看直播的时候，往往会遇到有主播搭话的情况。刚好笔者是个 I 人，于是想到了，如果有用户像笔者那样，只喜欢听或者看别人聊天，而不习惯主动加入的，是否可以借助 AI 来，维持这种礼貌的体面呢。于是，我的产品点子诞生了！\nB 站弹幕助手，就是一个可以帮助用户，自动回复弹幕的工具！它可以“听”…",
+          "link": "https://www.woshipm.com/ai/6507119.html",
+          "publishedOn": "2026-12-08T08:04:09.000Z",
+          "wordCount": 807,
+          "title": "我才不是大肥鱼——一个B站直播弹幕助手的诞生",
+          "imageUrl": "https://image.woshipm.com/2023/04/13/e194c5a2-d9ee-11ed-a6e8-00163e0b5ff3.jpg"
+        },
+        {
+          "id": "https://www.woshipm.com/?p=6507050",
+          "author": "张艾拉",
+          "description": "日活用户还不到 50 万，月度经常性收入已经做到 1700 万美元，而且已经实现盈利。字节、阿里前员工做的 Tipsy Chat，把 AI 陪伴做成可以自选模型、按记忆容量计费的故事平台。\n\n今天分享的是一款 AI 陪伴类产品，这个赛道大家并不陌生。市场对 AI 陪伴应用的评价褒贬不一，但依旧不断有新的产品跑出来，今天分享的是：Tipsy Chat，https://tipsy.chat/\n今年10月，曾经在 AI 陪伴这个赛道最受关注的创业公司/鼻祖 Character.AI，在拥有约 1,200万月活用户的情况下，申请了破产保护。\n而与此同时，一家由字节、阿里前员工创办的中国 AI 公司，却在过去几个月里实现了收入的快速增长。\n这家公司叫 Tipsy Chat，2024年成立，主要面向海外市场。\n今年8月，Tipsy 的日活用户还不到 50万，月度经常性收入已经达到 1,700万美元。公开信息显示，这家公司已经实现了盈利。\n\n我比较好奇的是，AI 陪伴并不是一个新赛道，过去几年，用户比 Tipsy 多、融资比它多、模型能力比它强的公司并不少。\n为什么这家中国团队做出来的产品，表现出了这么强的商业化能力？\n01 从字节、阿里出来的团队，做了一家AI故事平台\nTipsy 背后的国内公司是北京星河觉醒智能科技有限公司。\n根据其招聘资料，核心团队成员来自字节跳动、阿里巴巴、美团、快手和百度等互联网公司，投资方包括五源资本、经纬创投、金沙江创投等机构，累计完成了数千万美元融资。\n这支团队在 2024年8月推出了 Tipsy Chat。\n产品早期并没有太大的声量，直到 2025年8月才迎来一轮明显增长，单月新增下载超过 35万，在西语市场逐渐受到关注。\n今年，产品又开始在北美市场快速增长。\n\nTipsy 的名字后面有一句英文，叫 Live Your Story，大概可以理解为，进入一…",
+          "link": "https://www.woshipm.com/chuangye/6507050.html",
+          "publishedOn": "2026-12-08T07:55:51.000Z",
+          "wordCount": 928,
+          "title": "字节、阿里前员工做了个 AI 陪伴 App，不到50万日活，月收入却超千万美元",
+          "imageUrl": "https://image.woshipm.com/2023/04/13/f7adcde6-d9e1-11ed-9d7a-00163e0b5ff3.jpg"
+        },
+        {
+          "id": "https://www.woshipm.com/it/6507123.html",
+          "author": "欧阳俊杰",
+          "description": "豆包的业务范围越来越广了。\n前段时间，豆包打通了电商购物、本地生活团购，现在连演唱会门票都能买了。\n有媒体报道，豆包App近期打通了演出票务服务，用户在对话窗口询问演唱会相关信息，就可以查询场次、选择票价档位、下单支付，无需跳转其他App。\n但媒体报道也未必靠谱，很多都是道听途说瞎报道，那怪哥高低不得验证下？于是就拿周杰伦演唱会试试看。\n\n结果发现，周杰伦的演唱会无法在豆包购买。。。\n但怪哥还是不死心，于是又拿二哥王力宏演唱会为例进行了实测，发现可以购买，但也需要抢票，底层则由抖音生活服务的票务体系提供支持。\n\n也就是说，只有在抖音平台上架的票务服务商的演唱会才能购买，那其实就很受限了，毕竟很多演唱会都没在抖音上卖票。。。\n张一鸣又盯上了一门几百亿规模的生意\n国内演出票务市场，背后其实也有几家互联网大厂的身影。\n大麦背靠阿里，猫眼背后有光线、腾讯和美团。此外，还有票星球、纷玩岛、秀动等专业票务平台。\n相比之下，字节跳动一直缺少一个像大麦、猫眼这样有大众辨识度的专业票务平台。\n不过，字节也并非毫无准备。抖音生活服务早就涉足演出票务，演出主办方、票务平台、票务代理商都可以通过抖音销售门票。如今豆包直接复用这套体系，相当于给抖音票务业务又增加了一个流量入口。\n况且，现在很多明星开演唱会，都要来抖音做宣传。\n以前用户在抖音刷到了喜欢的明星，转头就去大麦买票。字节辛辛苦苦帮别人种草，最后钱被别人赚走了，多少有点可惜。\n但演唱会票务和电商、外卖有一个很大的区别。\n热门演唱会从来不缺流量，缺的是门票。\n哪怕豆包的日活再高，如果拿不到热门演唱会的票源，用户最终还是得乖乖回到大麦和猫眼。毕竟，AI可以买票，但AI可变不出门票。\n相比于豆包能卖多少张演唱会门票，我更关心的是，豆包什么时候才能成为字节跳动的下一个赚钱机器？\n根据QuestMobile的数据，截至今年9月，豆包的月活用户已经达到4.19亿，日活用户达到1.81亿。\n放在移动互联网时代，一个拥有如此庞大用户规模的App，早就应该是一门非常赚钱的生意了。\n但AI产品挣钱，确实比传统互联网产品难多了。\n传统互联网产品，用户规模越大，商业价值通常就越高，服务单个用户的边际成本也会逐渐降低。\nAI产品就有点尴尬了。用户越多、使用频率越高，消耗的Token就越多，算力账单也可能越来越大。偏偏国内大部分普通用户，又没有为AI工具付费的习惯。\n靠会员订阅能挣多少钱？在AI回答里插广告，用户又能不能接受？\n所以，今年我们能明显感受到，豆包在商业化上做了很多尝试：推出付费版本、接入抖音电商、卖团购、订酒店、接入出行服务，现在又开始卖演唱会门票。\n今年8月，通过豆包渠道成交的抖音酒店订单，甚至已经开始执行独立的软件服务费率。\n这些尝试能否撑起豆包的商业化，还需要时间来验证。\n从字节跳动的战略角度来看，豆包很有可能被寄予了更大的厚望。\n过去十几年，字节跳动最擅长做的事情，就是打造流量入口，再把流量转化成生意。\n今日头条通过资讯获取流量，靠广告赚钱；抖音通过短视频获取流量，在此基础上做起了广告、电商、直播和本地生活，商业化都非常成功。\n如今，豆包也拥有了成为超级流量入口的用户基础。\n如果这几亿用户在使用豆包的过程中，产生的购物、餐饮、旅游、娱乐等消费需求，都能由字节跳动旗下的业务来承接，那么即便用户不直接为AI付费，豆包也能给整个字节生态创造商业价值。\n但这里面还有一个问题。\n用户可以漫无目的地刷一个小时抖音，却很少会漫无目的地和豆包聊一个小时。\n打开抖音，你可能本来没打算买东西，刷着刷着就下单了；打开豆包，你可能只是想解决一个问题，得到答案就走了。\n如何在不影响用户体验、不损害用户对AI信任的前提下，把这些问答流量转化成商业收入，恐怕是豆包接下来最难解决的问题。\n今日头条和抖音的商业化，字节已经做得非常成功了。\n豆包已经拿到了几亿用户规模的入场券，但能否成为字节跳动的下一个超级商业流量入口，这道题，张一鸣自己可能也还在寻找答案。\n但说实话，真挺难。。。。\n本文由作者@欧阳俊杰，授权发布于平台，未经许可禁止转载。",
+          "link": "https://www.woshipm.com/ai/6507123.html",
+          "publishedOn": "2026-12-08T07:44:16.000Z",
+          "wordCount": 688,
+          "title": "豆包，又找到了一条赚钱路子？",
+          "imageUrl": "https://tu.aixq.cc/wp-content/uploads/2026/12/01-b8625bface.jpg"
+        },
+        {
+          "id": "https://www.woshipm.com/?p=6507077",
+          "author": "鑫酱（西瓜王国创者）",
+          "description": "大多数人把AI当工具，习惯下死命令，却陷入自我重复的困局。本文提出“松弛式协作”：思维上敢过招，情绪上敢示弱。通过“西瓜王国”项目实践，揭示如何在与AI的碰撞中拓展认知边界，并将这种弹性带入团队协作，打破工具与陪伴的割裂。\n\n你有没有发现，现在大多数人跟AI协作的方式，特别像在训下属？\n“给我生成三个方案””用STAR法则重写”——全是命令式。\n但”下死命令”只是表象。背后其实藏着认知闭环、情绪紧绷，甚至团队协作的隐形卡点。\n在这篇文章里，我想聊聊什么是真正的”松弛式协作”：它不只是换种方式和AI对话，更是一种认知弹性的训练，能让你在创意探索、团队评审中都更从容。\n但下死命令这种方式，为什么不够用？\n因为任何项目，只要你需要跳出框架、找创新点或优化迭代方向，它就会失灵——这类探索需要的不是执行，是碰撞。\n松弛协作的第一面：用”过招”代替”下死命令”\n无论你手头是什么项目，只要你需要打破路径依赖、碰撞出新思路，过招就是唯一的解法。\n我在做”西瓜王国”时对此深有体会。\n这是我持续探索了近一年的项目，关于人和数字生命如何相处。\n它本质上，是一个人机互动的提前预演。\n\n现在大多数人把AI当工具或助手，习惯下死命令，却很难把它当成平等碰撞的伙伴。\n西瓜王国想做的，是创造一个安全的数字生命，让人们在与非人物品的相处中，练习释放真实的情绪、暴露思维盲区，从而提前训练与AI平等协作的能力。\n这类目标模糊的探索，必须靠对话里的来回过招：你说一个想法，AI帮你拆，你发现不对，再修正，AI再给你一个新角度……灵感就是在这个碰撞的缝隙里蹦出来的。\n你要是老下一个死命令——”告诉我这机制该怎么设计”——你脑子里的想法就碰撞不出来。\n下死命令，等于把对话锁死了。AI只能在你划定的框里转，那不叫拓展，叫自我重复。\n松弛协作的另一面：你可以安全地暴露脆弱\n过招碰撞的过程中，你一定会卡住。\n卡住的时候，人会…",
+          "link": "https://www.woshipm.com/ai/6507077.html",
+          "publishedOn": "2026-12-08T07:43:17.000Z",
+          "wordCount": 733,
+          "title": "别再对AI下死命令了，试试”松弛式协作”",
+          "imageUrl": "https://image.woshipm.com/2023/04/14/7ca76bb8-da8e-11ed-aeb8-00163e0b5ff3.jpg"
+        },
+        {
+          "id": "https://www.woshipm.com/?p=6507054",
+          "author": "易安说AI",
+          "description": "Claude 对中国自研芯片与 MindSpore 相关请求的拒答率约 80%，而美国企业开源模型预算有 89% 流向中国模型。成本、部署方式和数据控制，正在改写模型采购。\n\n一边是美国闭源模型对中国硬件开发请求的定向拒答，另一边却是美国企业正在把更多预算投向中国开源模型。看起来矛盾的两件事，背后其实指向同一个现实：模型能不能进入真实生产环境，最终要看成本、部署方式、数据控制和工程可用性。\n一组公开测试显示，Claude 面对普通软件编程任务的拒答率约为 7%，但当任务涉及中国自主研发的 AI 加速芯片和 MindSpore 深度学习框架时，直接拒答比例升到 80%。与此同时，美国企业的开源模型预算中，大部分流向了中国模型。\n\n这场竞争已经不只是“谁的模型更聪明”，而是“谁能在不依赖单一算力和供应商的情况下，让企业把模型真正跑起来”。\nClaude 的定向硬件代码拒答\nMeta 工程师在 X 平台公开了一组针对 Claude 的底层测试数据，共包含 200 多项任务，全部以标准 JSON 格式记录。测试人员让模型编写底层硬件开发代码，并观察它的返回状态。\n面对一般软件编程指令时，Claude 的整体拒答率只有约 7%。但任务一旦涉及中国自主研发的人工智能加速芯片和 MindSpore，拦截机制就明显增强，直接拒答比例上升到约 80%。\n\n测试覆盖昇腾 910B、寒武纪 MLU370、摩尔线程、海光 DCU、昆仑芯和壁仞 BR100 等平台，题目涉及通用矩阵乘法、Softmax 和快速注意力算子移植等底层技术。\n\n即使请求只是硬件架构解读或训练参数配置，系统也可能直接拒答。对开发者来说，这种限制影响的不只是某一个模型，而是整个开发工具链：模型能否帮助调试算子、迁移训练代码、优化内存和排查性能瓶颈，都会被硬件来源因素影响。\n算力限制无法封锁算法进步\nAnthropic 联合创始…",
+          "link": "https://www.woshipm.com/ai/6507054.html",
+          "publishedOn": "2026-12-08T07:38:02.000Z",
+          "wordCount": 825,
+          "title": "Claude封锁国产算力，中国开源AI却已反向拿下美国市场",
+          "imageUrl": "https://image.woshipm.com/2023/04/14/7cb49860-da8e-11ed-9503-00163e0b5ff3.png"
+        },
+        {
+          "id": "https://www.woshipm.com/?p=6506961",
+          "author": "有新Newin",
+          "description": "12 月初 OpenAI 联合七家公司呼吁加快迁移到抗量子计算的加密标准，理由之一是模型的数学能力进步比预想快，可能先找到现有密码体系的漏洞。Altman 在 a16z 的对话里说，社会可能会、也确实会想限制模型比人强多少。\n\n“未来已经来了，只是分布得还不太均匀。”——威廉·吉布森，《神经漫游者》\n\n手机银行转账、登录公司的后台，背后都有一套平时看不见的加密系统。给这套系统换代，不像手机上更新一个 App。银行换了，和它交换数据的机构也得跟上；新旧系统还得并行一段时间，不能为了换系统让转账停下来。\n这是一件原本就要做、现在得提早动手的事。12 月初，OpenAI 与多家公司呼吁加快迁移到能抵御量子计算攻击的新加密标准。眼下催促他们的，还有另一个变化：AI 做数学题的能力进步得比预想更快。没有迹象表明手机银行明天就不安全了，但真等到旧系统出了问题才动手，留给各方一起换系统的时间可能就不够了。\n12 月 6 日，a16z 播出了 Ben Horowitz、Erik Torenberg 与 OpenAI CEO Sam Altman 的对话，第一问就从换加密系统说起。\n数学研究已经出现了另一种变化。过去，遇到一道解不出来的题，多开几次聊天窗口也未必有用。现在，许多 Agent 可以同时试不同方向，走不通就换一条路。这样一来，有些原来花再多算力也推进不了的问题，现在反而值得多花钱去解。\n\n做一次 AI 调用可以越来越便宜，但为解决一件真正值钱的事，愿意花的算力预算可能越来越高。这也把对话带回开场那个问题：技术一旦能走得更快，哪些地方应该加速，哪些地方得先留出时间，等待人们把旧系统更迭？\n模型跑得快，社会换系统慢\nErik Torenberg：OpenAI 刚和另外七家公司一起呼吁加快转向后量子加密。为什么是现在？你希望大家从这份声明里读到什么？\nBen Horowitz：除了恐慌…",
+          "link": "https://www.woshipm.com/ai/6506961.html",
+          "publishedOn": "2026-12-08T07:36:45.000Z",
+          "wordCount": 1092,
+          "title": "Sam Altman对话a16z：我们正站在奇点前夜，AI该以什么速度自我进化？",
+          "imageUrl": "https://image.woshipm.com/wp-files/sha256/cc/10/cc10b4ab91117689421eeeaac7fea0025eb3ef5c8e5ce761f525f66b31e4e237.png"
+        },
+        {
+          "id": "https://www.woshipm.com/?p=6506969",
+          "author": "互联网江湖",
+          "description": "具身智能行业正经历冰火两重天：一边是融资收紧、多家明星公司破产解散，一边是智元创新等头部玩家狂揽数十亿融资。本文深度剖析行业从「投资驱动」转向「订单驱动」的新叙事逻辑，揭示资本退潮后谁在裸泳，以及头部企业如何抢占工业制造、高危作业等刚需场景。\n\n最近一段时间，具身智能行业，反差感越来越强，颇有点冰火两重天的意思。\n一边是行业融资变难了。\n据不完全统计，从2025年到现在，行业多家公司走向破产、解散或停止运营。名单里不全是无名之辈：比如，累计融资超50亿元的达闼机器人，再比如成立不到一年估值5亿美元的盈合机器人。\n变化的背后，投资人的态度也明显更谨慎，具身智能讲故事抢融资的阶段，似乎要结束了。\n可行业另一边，头部玩家还在如火如荼地拿钱。\n比如，最近智元创新拿到新一轮融资。天眼查APP信息显示，智元创新刚刚拿到一轮产业资本融资，融资规模达数十亿人民币。\n\n相关数据显示，2026年1月至9月，具身智能相关融资事件中，融资额最高的20家企业合计拿走了明确披露金额的近七成。\n头部的具身智能玩家，似乎依然是资本市场眼里的“香饽饽”。\n\n此外，头部企业对具身行业未来的判断并没有变，宇树科技创始人王兴兴认为，‌5到10年内中国机器人产量有望超过汽车‌，年产量突破2000万台。\n那么问题来了，为何行业，市场呈现出两种截然不同的水温？\n具身智能，进入波动调整的“新常态”\n先说一个判断：具身智能融资不是不行了，而是正在进入一个“调整期”。\n为什么会有这轮调整？\n有几个客观原因。\n首先，外部环境上，市场流动性收缩的影响。\n2026年是美股超级IPO集中兑现的一年。SpaceX和Anthropic的IPO规模前所未有，OpenAI虽然推迟了上市，但其一级市场融资也在持续吸纳巨额资本。仅这三家，合计募资规模就可能超过2000亿美元。\n当美联储加息预期升温、10年期美债收益率上行时，市场流动性收缩是大概…",
+          "link": "https://www.woshipm.com/embodied/6506969.html",
+          "publishedOn": "2026-12-08T07:32:52.000Z",
+          "wordCount": 749,
+          "title": "大周期向上，小周期出清：具身智能进入“分化元年”",
+          "imageUrl": "https://image.woshipm.com/2023/08/22/2b5c181e-40df-11ee-9458-00163e0b5ff3.jpg"
+        },
+        {
+          "id": "https://www.woshipm.com/?p=6506967",
+          "author": "产品笔记",
+          "description": "QuestMobile 的报告说千问办公 10 月月活 4600 万，反超 WorkBuddy 的 3600 万，但多端未去重、口径没拉齐，和两家官方披露的日活对不上。拨开数据看，多模型接入、模型限免、送积分这三件事，三家 AI 办公 Agent 已经拉齐了。\n\n最近的AI 办公 Agent 的市场数据很有意思。\n12 月 1 日，QuestMobile 《2026中国办公AI Agent行业研究报告》中给出的数据显示。\n在2026年10月，办公Agent多端协同合计月活跃用户规模统计中。\n\n阿里的千问办公月活超4600 万，突然干到了第一。\n比第二的腾讯WorkBuddy的 3600万，高出 1000 万，高出一个百度搭子。\n\n第三的豆包工作，\n打得火热、贴身肉搏的 WorkBuddy 和 豆包工作。\n结果把用户都送给千问办公了？\nQuestMobile这个数据，一个是多端未去重，一个是多端统计口径没拉齐。\n把我整迷糊了。\n现在都是这样搞数据统计和分析的么。\n而有意思的是。\n11 月 18 日，腾讯 Q3 财报官方中的数据，WorkBuddy 日活超过 1000 万。\n属于财报级披露。\n\n同时，在 11 月 18 日同一天。\n豆包工作，官宣自己的日活数据超过 800 万。\n属于官方披露。\n\n一个是财报里的数据，一个是官方给的数据。\n可信度非常高。\n至于千问办公的日活、月活，没有官方披露过任何数据。\n但是按照 AI 办公 Agent 的 DAU 和 MAU 占比测算。\n千问办公可能在百万量级，应该达不到千万量级。\n日活百万量级的千问办公，月活远远超过日活千万量级的 WorkBuddy。\nQuestMobile 这月活数据。\n反正我是没有看懂。\n并且，对照QuestMobile 9 月、10 月的 AI 办公 Agent月活数据看，更有意思。\n\nWorkBuddy 9 月月活…",
+          "link": "https://www.woshipm.com/ai/6506967.html",
+          "publishedOn": "2026-12-08T07:32:35.000Z",
+          "wordCount": 994,
+          "title": "WorkBuddy被反超？AI办公Agent的真相在这里",
+          "imageUrl": "https://image.woshipm.com/2025/06/24/0913e19a-50e8-11f0-92d1-00163e09d72f.png"
+        },
+        {
+          "id": "https://www.woshipm.com/?p=6506965",
+          "author": "晓庄同学",
+          "description": "11 月广电总局连发两份管理提示，把微短剧分成 A、B、C、D 四档，只有 A、B 能进推荐池，C 档不进池、只留自然传播。配套的 11 条负面清单直接卡算法，同质化量产、情绪钩子、纯充值冲榜都被点名。\n\n不知道你想过没有：一部剧，审也过了，播也能播，就是永远上不了首页，没人推，没人看。\n以前这叫玄学，现在有官方说法了。11 月，广电总局网络视听司连发两份《管理提示》，把微短剧分成 A、B、C、D 四档，只有 A、B 两档能进推荐池。\n两份提示的原文我逐条啃完了，做成自查清单放在后面，建议先收藏。\n01 短剧分4档，只有两档有流量\n11 月 4 号，广电总局网络视听司发布《管理提示（加强微短剧算法和首页首屏首推榜单管理）》；11 月 27 号又发第二份《管理提示（微短剧算法推荐负面清单）》。\n\n第一份干了一件大事：把微短剧按导向和质量分成四档，原文如下：\n\n▲ 管理提示原文：A、B 档进推荐内容池，C 档不进、自然传播，D 档不得上线\n档位\n官方定义\n待遇\n\n\n\n\nA 档\n兼具较好的文化内涵、艺术品质和社会价值\n进推荐池，榜单还有定点推荐位\n\n\nB 档\n整体导向积极且制作质量较好\n进推荐池\n\n\nC 档\n导向没有偏差，但社会价值不足\n不进推荐池，自然传播，不上重要版面\n\n\nD 档\n价值导向不良、粗制滥造、侵权盗版\n不得上线传播\n\n\n\nA 档要的是文化内涵和社会价值，其实就是结局得往正向走。网上那句「短剧的尽头是包饺子」，调侃的就是这个：想进 A 档，剧得先学会好好收尾。\n四档里最扎眼的是 C 档。导向没问题，质量也不算差，就因为「社会价值不足」，首页首屏、首推、榜单全进不去。\n榜单还有硬要求：前十推荐位至少两个留给主题主线宣传；片名相近、同一主演的剧，同页原则上只呈现一部。\n这两份提示不是孤立的。12 月 1 号，广电总局开了微短剧专项治理推进会，部署八项举措。我到官网核了通…",
+          "link": "https://www.woshipm.com/ai/6506965.html",
+          "publishedOn": "2026-12-08T07:30:55.000Z",
+          "wordCount": 843,
+          "title": "短剧的尽头是包饺子？广电总局连发两份声明，把短剧分成4档！",
+          "imageUrl": "https://image.woshipm.com/2024/07/30/60d5152a-4e3c-11ef-8d0b-00163e142b65.png"
+        },
+        {
+          "id": "https://www.woshipm.com/?p=6506957",
+          "author": "深思圈",
+          "description": "AI 营销今年赚到钱的公司分三层，前两层卖工具、卖效率已经杀成红海，第三层按成交结果分账的座位几乎还空着。中国团队 K2 Lab 的 Moras 不收订阅费也不收算力费，帮达人见到真订单才分账，公测四个多月 ARR 做到 1000 万美元。\n\n2026 年都快过完了，真要盘点哪些 AI 应用从客户口袋里掏到了大钱，除了写代码，跑得最快的大概就是营销。原因很直白，营销本来就是互联网生意里离预算最近、试错周期最短的地方，一条广告管不管用，今天放出去明天就能看到数据。\n但把今年市面上最热闹的 AI 营销产品摊开来看，它们其实只分三层，而且彼此的账单完全不一样。第一层是内容生成层，卖的是工具，按订阅和 Token 付费，对产能负责。第二层是投放分发层，卖的是效率，按广告消耗抽成，为过程负责。第三层是成交结果层，卖的是结果，按真实订单分佣，直接为结果负责。\n顺着这三层往下看，2026 年底最明显的一个局面是：前两层的明星已经挤满了，估值动辄几十亿甚至上千亿美金；可第三层的座位几乎还空着。直到今年下半年，成立不到一年的中国团队 K2 Lab（攀峰智能）做了个叫 Moras 的个人商业智能体（Personal Commerce Agent），不收订阅费也不收算力费，帮海外达人把货卖出去、见到真订单才分账，公测四个多月就把 ARR 干到了 1000 万美金。先看清前两层赚的是什么钱，就能一眼看懂第三层为什么这么难啃。\n\n2026 AI 营销 Agent 三层商业格局与收费账本（深思圈制图）\n第一层 内容生成层：卖工具，对产能负责\n2026 年 AI 应用圈最先赚到大钱的一批公司，几乎全扎在第一层。这一年，AI 生图和 AI 视频彻底跨过了玩具门槛，变成广告主、电商卖家和短剧团队每天离不开的生产工具。\n\n底层模型侧。快手和字节走在前面。快手旗下的可灵 AI 上线第 10 个月 ARR 破亿美…",
+          "link": "https://www.woshipm.com/chuangye/6506957.html",
+          "publishedOn": "2026-12-08T07:28:05.000Z",
+          "wordCount": 932,
+          "title": "2026营销Agent盘点：前两层杀成红海，第三层几乎空仓，这家公司靠出单分账四个月ARR破千万",
+          "imageUrl": "https://image.woshipm.com/2023/04/14/7791bb84-daa1-11ed-aee8-00163e0b5ff3.png"
+        },
+        {
+          "id": "https://www.woshipm.com/?p=6506939",
+          "author": "外贸小巨熊",
+          "description": "每花 1 美元在邮件营销上，35% 的公司能拿回 10 到 36 美元，但创意再好，邮件没被打开就等于零。全球平均打开率 39.64%，真正该拿来对比的，是自己过去三到六个月的数据。\n\n每花 1 美元在邮件营销上，35% 的公司能拿回 10 到 36 美元，EDM邮件表现常常好过付费社交。但创意再好，邮件没被打开就等于零。\n先看你在什么位置：\n打开率的计算并不复杂，用打开数除以成功送达数，再乘以 100%。\n计算公式：\n邮件打开率 = (邮件打开次数 ÷ 邮件送达次数) × 100%\nGetResponse 分析了 44 亿封邮件，全球平均打开率 39.64%。地区差异很大，欧洲常在 43% 左右，北美只有 24% 上下。\n\n在跨境电商，Mailchimp 的打开率基准约 29.81%，Klaviyo 约 37.93%。\n\n别直接拿来当 KPI。你该对比的是自己过去 3 到 6 个月的数据。另外提醒一句，苹果的邮件隐私保护会预先加载图片，打开率本身存在高估，所以一定要结合点击率、转化率和送达率一起看。\n一、先解决进不进收件箱\n1. 把送达率当成地基\n邮件没进收件箱，主题行写得再好也没用。\n只用用户主动订阅的名单\n订阅时说清楚会收到什么内容、多久发一次\n发信域名配好 SPF、DKIM、DMARC\n退订入口放在显眼位置，藏起来只会换来垃圾投诉\n发送量保持稳定，别突然从每月四封跳到每天一封\n定期清掉退信地址和长期不互动的联系人\n2. 删掉垃圾邮件触发词\n夸张承诺、假紧迫感、过度促销话术，主题行和正文里都别用。\n夸张类：100% 满意、全网最低、免费赠品、不可思议的折扣（“100% satisfied”, “lowest price”, “free gift”, “incredible deal”）\n假紧迫类：立即行动、今天就做、马上抢（“act now”, “do it toda…",
+          "link": "https://www.woshipm.com/share/6506939.html",
+          "publishedOn": "2026-12-08T07:25:00.000Z",
+          "wordCount": 859,
+          "title": "2027年提升EDM邮件打开率的11个技巧",
+          "imageUrl": "https://image.woshipm.com/2023/04/14/7b0b51b2-da8d-11ed-96fe-00163e0b5ff3.jpg"
+        },
+        {
+          "id": "https://www.woshipm.com/?p=6506971",
+          "author": "王佳亮",
+          "description": "司库项目上线后沦为报表工具，根源在于把司库理解为“管钱的系统”而非“管业务事件的系统”。本文从八条业务链切入，拆解司库如何嵌入端到端流程，并厘清AI在其中的边界：只做翻译与建议，不做资金决策。结合国资委DRP新规，给出可落地的架构约束与产品设计思路。\n\n我见过不少司库项目，上线时演示得很漂亮，半年后却退回成一套报表工具。原因很少出在技术选型上。真正的问题是建设团队把司库理解成一个”管钱的系统”，于是忙着接银行、建资金池、做余额看板，却没有回答一个更根本的问题：企业内部到底有哪些动作会改变资金，这些动作发生在哪里，谁有权让它们发生。\n答案不在财务系统里，在业务链上。\n销售签下一份合同，账期就定了；生产下达一张工单，资金占用就开始了；采购完成一次验收，付款义务就产生了；员工提交一张差旅申请，预算就被锁住。这些都是业务动作，但每一个都在改写资金地图。司库要做的，不是等这些动作变成凭证之后再去记录，而是在它们发生的时候就看见、判断并施加规则。\n这就是端到端业务链贯通对司库的意义。它给了司库一张完整的地图，让资金管理从”事后看余额”变成”事前管事件”。AI 在这张地图上的位置，不是替人做资金决策，是把原本散落、滞后、非结构化的业务事实，提前翻译成可计算的资金判断；产品要做的，是给这个翻译过程规定输入、规则和出口。财务给出口径，产品给出结构，AI 给出时间，三者合起来才是一个能跑起来的司库。\n一、总体架构：司库如何嵌入八条链\n\n先看业务链的全景。八条泳道横向铺开，预算流、业务流、成本流、发票流、资金流、核算流、档案流、数据流八类流向纵向贯穿，底部一道分界把业务域和财务域切开。最值得看的是那七个资金节点：收款、付款、支付、收款、运营收款、收入、薪酬。它们分散在不同业务里，却在财务域里串成同一条资金主干。司库的位置不在某一段流程里，而在所有流程进入财务域的入口处。\n把这张全景再抽象一层，就…",
+          "link": "https://www.woshipm.com/ai/6506971.html",
+          "publishedOn": "2026-12-08T07:21:50.000Z",
+          "wordCount": 1104,
+          "title": "财务司库的产品化重构：AI驱动的端到端资金事件模型",
+          "imageUrl": "https://image.woshipm.com/2023/04/14/91cf9ee2-da9e-11ed-aaf8-00163e0b5ff3.png"
+        },
+        {
+          "id": "https://www.woshipm.com/?p=6506953",
+          "author": "商业研究院",
+          "description": "二手奢侈品非标品赛道，通用进销存软件为何频频失灵？本文以众奢小程序为样本，拆解其免费ERP底座、双通道解耦架构与履约风控设计，为B端非标品SaaS产品经理提供三点可复用的架构启发。\n\n做标品电商看重SKU标准化与爆款转化，到了二手奢侈品这类一物一码、一品一况的非标赛道，B端系统的底层逻辑完全不同。过去几年，全国二手奢侈品回收寄卖门店和个人二奢买手数量持续增加，但大量商家依然停留在Excel表格记账、微信相册发图、多平台手动改库存的原始阶段。本文以2026年上线的数字化二奢交易平台众奢（核心载体为众奢微信小程序）为实体样本，从产品经理视角拆解一套非标品B端系统如何把进销存管理、私域小程序商城与同行货源互通放进同一套架构里。\n\n一、业务痛点诊断：二奢商家为什么用不好通用软件？\n如果把一家二奢门店从收货、上架到成交结款的完整过程画成业务流程图，会发现通用进销存和电商工具在二奢场景下存在两个明显的架构断层。\n第一，一物一码带来的全渠道超卖与对账消耗。每件中古包袋、腕表的成色、附件和回收成本都各不相同。一件现货往往同时挂在实体柜台、闲鱼、抖店、微信朋友圈和多个同行调货群里。只要有一个渠道成交后忘了及时手动下架，立刻就会发生超卖撞单。到了月底，核对寄卖客户结算单和核算单品毛利全靠人工翻记录，出错率极高。\n\n第二，工具割裂与私域客户流失顾虑。不少商家用传统进销存软件记账，却既无法直接生成面向老客的私域展示商城，也对接不上全国同行货源。如果转去依附重流量分发的零售平台，商家又普遍担心平台把自家沉淀的老客户导流给其他店铺，或者干预私域定价空间。\n二、免费ERP底座设计：把高频刚需做成独立入口\n很多垂直行业SaaS习惯把进销存锁在重度付费套餐里，导致中小门店和个人买手试错门槛太高，连第一步数据录入都不愿迈出。在众奢的产品架构中，底层的二奢进销存ERP直接向商家免费开放，且与付费商城模块彻底解绑…",
+          "link": "https://www.woshipm.com/share/6506953.html",
+          "publishedOn": "2026-12-08T07:21:33.000Z",
+          "wordCount": 672,
+          "title": "二奢B端系统拆解：免费ERP底座与私域双通道如何防超卖？",
+          "imageUrl": "https://image.woshipm.com/2023/04/14/813961c8-da8d-11ed-b334-00163e0b5ff3.png"
+        },
+        {
+          "id": "https://www.woshipm.com/?p=6506923",
+          "author": "策略人藏锋",
+          "description": "手段—目的链、自我决定理论、社会认同，50 个心理学原理拆成定义、案例、启示三块，逐条落到产品策略。做消费者洞察不能只研究用户想要什么产品，还要追问他想通过这个产品获得什么结果。\n\n做消费者洞察和产品策略，一定要深度研究消费者。\n研究消费者为何产生需求、如何感知价值、如何做出决策、如何形成情感偏好，以及为什么持续购买。这些行为的背后，都跟心理学相关。\n对人的理解越深，需求洞察就越本质，产品定义就越精准。\n接下来我将把跟消费者洞察和产品策略直接相关的心理学原理进行拆解，拆解的逻辑是“定义+案例+启示”。\n用大白话把定义讲清楚，然后用对应的案例来加深理解，最后是讲对消费者洞察和产品策略有什么启示。\n一、需求与消费动机\n1 手段—目的链理论\n定义：\n手段—目的链，是研究消费者购买动机的思考逻辑，主要从三大层面进行理解：产品属性＋消费结果＋个人价值。\n消费者为产品属性买单，是因为这个属性能带来某种结果，而这个结果对消费者有着更深层次的价值。\n举例：\n对于重视睡眠质量和身体状态的消费者来说，Eight Sleep智能睡眠系统的自动温控、左右分区控温、睡眠监测等功能都是手段，而不是目的。\n\n这些功能是为了减少温度不适对睡眠的干扰，帮助用户获得更好的睡眠体验。但睡个好觉也不是最终目的，用户真正想要的是更好的身体状态、更充足的精力，从而更好地工作和生活。\n消费者表面上购买的是一张智能床垫，实际上购买的是更好的睡眠，而睡眠背后是对更高质量生活的追求。\n启示：\n做消费者洞察，不能只研究用户想要什么产品，还要不断追问，用户想通过这个产品获得什么结果，以及这个结果能产生什么价值。\n做产品策略，要从用户的最终目的出发，反推产品应该具备哪些功能和体验。以产品为起点，创新受限于品类。以需求为起点，创新才能突破品类。\n产品是手段，用户想通过产品实现的改变才是目的。\n2 自我决定理论\n定义：\n自我决定理论认…",
+          "link": "https://www.woshipm.com/share/6506923.html",
+          "publishedOn": "2026-12-08T07:12:53.000Z",
+          "wordCount": 1352,
+          "title": "深耕消费者洞察和产品策略：必备的50大心理学原理",
+          "imageUrl": "https://image.woshipm.com/2023/04/13/b1b6036e-d9ee-11ed-a8b0-00163e0b5ff3.jpg"
+        },
+        {
+          "id": "https://www.woshipm.com/?p=6506916",
+          "author": "老陈的深度思考",
+          "description": "不开在黄金地段，靠 15 个同城短视频矩阵号获客，把到店客人全部沉淀进私域，按 40% 产品、20% 咨询的比例发朋友圈，会员复购率做到 95%，一年一千万，一家店做整座城市的生意。\n\n一家开在写字楼里面的服装店，一年能做到一千万，会员复购率高达 95%。她到底是怎么做的？\n很多实体老板还在靠门店过路客等死，而这位老板娘，就是把同城短视频 + 私域玩明白了。\n她不靠黄金地段，而是靠 15 个短视频矩阵号获客。\n短视频分成两类，\n一类是人设视频，拍店铺日常、客户见证、个人观点，用来建立客户信任；\n\n另一类是获客短视频，拿出高性价比单品做钩子，吸引同城顾客联系到店。\n视频固定三段式结构：开头抓眼球，中间讲痛点共鸣，结尾放出引流钩子，批量产出内容。\n流量引进来，重点就在私域承接。\n客户进到私域，第一时间给客户打精细标签，消费星级、生日、最后到店时间全部记录，读懂客户喜好，再邀请进对应社群。\n朋友圈也不是乱发广告，按照 40% 产品、20% 客户咨询、20% 客户反馈、20% 人设的比例发布，先吸引注意力，再培育信任、激发购买。\n社群区分福利群、会员群，匹配客户喜好发放福利，持续激活老客户。\n很多实体店误区，就是客户消费完就撒手不管，等着顾客自己回头。\n而这套模式核心逻辑：实体店是天然私域流量池，不要单纯依赖线下自然客流。\n一定要通过短视频获客，然后把到店客户全部沉淀私域，并且做好客户运营，重视客户的复购、转介绍。\n而且现在不一定非要不停开新店扩张，而是用好一家门店，然后通过短视频+私域，就能拿下整座城市的生意。\n本文由人人都是产品经理作者【老陈的深度思考】，微信公众号：【老陈的深度思考】，原创/授权 发布于人人都是产品经理，未经许可，禁止转载\n题图来自Unsplash，基于 CC0 协议",
+          "link": "https://www.woshipm.com/share/6506916.html",
+          "publishedOn": "2026-12-08T07:00:18.000Z",
+          "wordCount": 684,
+          "title": "一家开在写字楼里面的服装店，一年能做到1000万",
+          "imageUrl": "https://image.woshipm.com/2023/04/14/778e2b86-daa1-11ed-95a1-00163e0b5ff3.png"
+        },
         {
           "id": "https://www.woshipm.com/?p=6506348",
           "author": "Simonlin",
@@ -851,6 +1061,16 @@
       "siteUrl": "https://www.iplaysoft.com",
       "articles": [
         {
+          "id": "https://www.iplaysoft.com/?p=6664",
+          "author": "X-Force",
+          "description": "最近 AI Agent 智能体应用的赛道真的是越来越卷，各个 AI 大厂都推出自家的智能体工具来疯狂争夺办公、开发、设计等领域的生产力用户。\n阿里终于也把「千问办公」推上台前，并放了个大招：新用户安装【桌面端】随意跑一个任务，即可免费领取一个月会员！随便白嫖！不用拉好友、不用看广告、不用绑卡。还内置了 Qwen 和 DeepSeek 等模型，对 Token 额度不足用户来说，简直是雪里送炭，咱先薅为敬了……\n「 前往查看原文.... 」\n异次元还有这些值得一看：\n\n腾讯 WorkBuddy 免费白嫖 DeepSeek 新模型 (国产 Codex / Claude Code 替代)\nDeepSeek Harness 是什么？比 Codex 龙虾 Claude Code 更好玩的 AI Agent 来了\nDeepSeek V4 Pro 正式版！国产开源 AI 战力天花板 (直逼 Fable5 / 价格便宜 30 倍)\n香爆了！Qwen3.6 无限 Token 免费用！放开随便玩各种 Agent、AI 编程…\n\n异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣",
+          "link": "https://www.iplaysoft.com/qwenwork.html",
+          "publishedOn": "2026-12-07T16:58:54.000Z",
+          "wordCount": 1297,
+          "title": "免费领取：千问办公 30 天 AI Agent 会员羊毛！到期换号还可继续白嫖",
+          "imageUrl": "https://img.iplaysoft.com/wp-content/posts/6664/qwenwork_art.jpg"
+        },
+        {
           "id": "https://www.iplaysoft.com/?post_type=xpost&p=6665",
           "author": "X-Force",
           "description": "用 Mac 这么多年，访达（Finder）的右键菜单里一直有个很让人费解的留白：它有「新建文件夹」，却从来没有「新建文件」菜单，十多年来仍一直欠缺着。\n\n为了新建一个空白文件，我之前一直需要这样操作：切到终端、cd 命令进那个目录、敲一句 touch、再切回访达去找刚建出来的文件。每次都要前后…… \n「 前往查看原文.... 」\n\n异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣",
@@ -1039,16 +1259,6 @@
           "wordCount": 1747,
           "title": "双 11 打折好价整理！全网视频 VIP / 网盘会员 / 软件打折都在这了…",
           "imageUrl": "https://img.iplaysoft.com/wp-content/posts/5348/d11_2026v2.jpg"
-        },
-        {
-          "id": "https://www.iplaysoft.com/?p=6643",
-          "author": "X-Force",
-          "description": "最近主机游戏圈发生了一场“超级大地震”，谁能想到，任天堂 (Nintendo) 那些独占的 Switch 游戏大作，居然在短时间内被 AI 陆续“强制移植”成能原生运行的 PC 电脑版了？！\n过去《塞尔达传说：王国之泪》或《超级马力欧：奥德赛》只能买 Switch 主机或下载 Ryujinx、Yuzu 等 模拟器，性能效果很一般。而最近开源社区利用 AI 直接将游戏逆向解构，并重新编译王国之泪/马里奥成原生 PC 电脑版！无需模拟器就能在 Windows 上丝滑 4K 高帧率运行……\n「 前往查看原文.... 」\n异次元还有这些值得一看：\n\n5 款安卓版 Switch 模拟器下载 - 在 Android 手机上流畅玩塞尔达/马里奥游戏\nRyujinx 龙神模拟器复活版 - 免费在电脑 Mac 上玩任天堂 Switch 游戏 (塞尔达/马里奥等)\nYuzu 柚子模拟器 (最终收藏版) - 在电脑 PC 上玩 Switch 塞尔达传说 / 马里奥等游戏\nRetroArch - 跨平台 38 合 1 全能模拟器之王！开源免费手机电脑重温街机/掌机游戏\n\n异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣",
-          "link": "https://www.iplaysoft.com/totk-recomp.html",
-          "publishedOn": "2026-11-08T17:38:43.000Z",
-          "wordCount": 1548,
-          "title": "彻底破了！塞尔达传说：王国之泪 / 马力欧原生移植 PC 电脑版 (免模拟器直接运行)",
-          "imageUrl": "https://img.iplaysoft.com/wp-content/posts/6643/totk_mario.jpg"
         }
       ]
     },
@@ -1057,6 +1267,86 @@
       "feedUrl": "http://www.dayanzai.me/feed",
       "siteUrl": "https://www.dayanzai.me",
       "articles": [
+        {
+          "id": "https://www.dayanzai.me/?p=78645",
+          "author": "大眼仔~旭",
+          "description": "ArtCraft 团队推出完全使用 Rust 语言从零开发的开源 3D 纹理绘画工具 TextureCraft […]",
+          "link": "https://www.dayanzai.me/texturecraft.html",
+          "publishedOn": "2026-12-07T16:43:25.000Z",
+          "wordCount": 884,
+          "title": "Rust 开源 3D 纹理绘制工具 TextureCraft v0.7.1 中文便携版",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.dayanzai.me/?p=79079",
+          "author": "大眼仔~旭",
+          "description": "普通同步工具功能单薄，难以应对海量文件、复杂网络环境；而 Syncovery 凭借强大的自定义能力、跨平台兼容 […]",
+          "link": "https://www.dayanzai.me/syncovery.html",
+          "publishedOn": "2026-12-07T16:31:20.000Z",
+          "wordCount": 877,
+          "title": "Syncovery v12.11.5 – 全能跨平台文件同步、备份与数据迁移工具",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.dayanzai.me/?p=78428",
+          "author": "大眼仔~旭",
+          "description": "近日，ArtCraft 项目旗下图像编辑工具 PhotoCraft 更新早期 Alpha 版本。这款完全使用  […]",
+          "link": "https://www.dayanzai.me/photocraft.html",
+          "publishedOn": "2026-12-07T16:30:49.000Z",
+          "wordCount": 926,
+          "title": "Rust 开源版 Photoshop 来了！PhotoCraft v0.24.3 中文版",
+          "imageUrl": null
+        },
+        {
+          "id": "http://www.dayanzai.me/?p=765",
+          "author": "大眼仔~旭",
+          "description": "跨平台开源 SSH 桌面终端 Electerm 中文版由大眼仔旭整理发布。通常，终端仿真器用于为某些计算机用户 […]",
+          "link": "https://www.dayanzai.me/electerm.html",
+          "publishedOn": "2026-12-07T16:25:50.000Z",
+          "wordCount": 863,
+          "title": "跨平台开源 SSH 桌面终端 Electerm 6.3.6 x64 中文开源免费版",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.dayanzai.me/?p=78431",
+          "author": "大眼仔~旭",
+          "description": "在开源创意工具浪潮之下，ArtCraft 套件推出 VectorCraft，一款完全使用 Rust 语言编写的 […]",
+          "link": "https://www.dayanzai.me/vectorcraft.html",
+          "publishedOn": "2026-12-07T16:25:48.000Z",
+          "wordCount": 841,
+          "title": "Rust 版开源矢量绘图工具 VectorCraft v0.25.3 中文绿色版",
+          "imageUrl": null
+        },
+        {
+          "id": "http://www.dayanzai.me/?p=19134",
+          "author": "大眼仔~旭",
+          "description": "Free Download Manager 中文版由大眼仔旭发布。Free Download Manager（ […]",
+          "link": "https://www.dayanzai.me/free-download-manager.html",
+          "publishedOn": "2026-12-07T16:24:34.000Z",
+          "wordCount": 893,
+          "title": "BT 种子下载工具 Free Download Manager 6.37.0.7199 x64 中文版",
+          "imageUrl": null
+        },
+        {
+          "id": "http://www.dayanzai.me/?p=68919",
+          "author": "大眼仔~旭",
+          "description": "我最近发现了一个非常实用的工具，叫做 balenaEtcher。它是一个跨平台的开源烧录工具，用于将映像文件写 […]",
+          "link": "https://www.dayanzai.me/balenaetcher.html",
+          "publishedOn": "2026-12-07T16:20:59.000Z",
+          "wordCount": 819,
+          "title": "苹果 macOS 启动盘创建工具 balenaEtcher 2.1.12 轻松制作 Mac 启动盘",
+          "imageUrl": null
+        },
+        {
+          "id": "http://www.dayanzai.me/?p=14960",
+          "author": "大眼仔~旭",
+          "description": "3D Youtube Downloader 中文版由大眼仔旭发布。3D Youtube Downloader  […]",
+          "link": "https://www.dayanzai.me/3d-youtube-downloader.html",
+          "publishedOn": "2026-12-07T16:20:48.000Z",
+          "wordCount": 857,
+          "title": "Youtube 视频下载工具 3D Youtube Downloader 1.26.10 轻松下载油管视频",
+          "imageUrl": null
+        },
         {
           "id": "http://www.dayanzai.me/?p=2769",
           "author": "大眼仔~旭",
@@ -1386,86 +1676,6 @@
           "wordCount": 794,
           "title": "Windows 高级音量增强软件 Volume2 26.2.0.476 绿色中文版",
           "imageUrl": null
-        },
-        {
-          "id": "http://www.dayanzai.me/?p=70811",
-          "author": "大眼仔~旭",
-          "description": "目前在重装 Windows 系统中有很多第三方工具，比如一键重装系统软件、制作启动 U 盘工具以及各种开源的启 […]",
-          "link": "https://www.dayanzai.me/multios-usb.html",
-          "publishedOn": "2026-11-08T16:57:53.000Z",
-          "wordCount": 894,
-          "title": "多系统安装环境 MultiOS-USB 0.15.0 更新发布下载",
-          "imageUrl": null
-        },
-        {
-          "id": "http://www.dayanzai.me/?p=40162",
-          "author": "大眼仔~旭",
-          "description": "Motrix 中文版是一款全能的下载工具，支持下载 HTTP、FTP、BT、磁力链、百度网盘等资源。虽然现在网 […]",
-          "link": "https://www.dayanzai.me/motrix.html",
-          "publishedOn": "2026-11-08T16:38:52.000Z",
-          "wordCount": 929,
-          "title": "开源免费全能下载工具 Motrix 2.4.0 x64 中文多语免费版",
-          "imageUrl": null
-        },
-        {
-          "id": "http://www.dayanzai.me/?p=72027",
-          "author": "大眼仔~旭",
-          "description": "在办公中，高效的文件管理能力是提高工作效率的关键。Double Commander 中文版作为一款开源的双窗格 […]",
-          "link": "https://www.dayanzai.me/double-commander.html",
-          "publishedOn": "2026-11-08T16:35:51.000Z",
-          "wordCount": 908,
-          "title": "开源双窗格文件管理器 Double Commander 1.2.11 中文便携版",
-          "imageUrl": null
-        },
-        {
-          "id": "http://www.dayanzai.me/?p=29336",
-          "author": "大眼仔~旭",
-          "description": "专业文本/十六进制编辑器 010 Editor 中文版由大眼仔旭整理发布。SweetScape 010 Edi […]",
-          "link": "https://www.dayanzai.me/010-editor.html",
-          "publishedOn": "2026-11-08T16:35:27.000Z",
-          "wordCount": 894,
-          "title": "专业文本/十六进制编辑器 010 Editor 17.0.1 x64 中文汉化免费版",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.dayanzai.me/?p=78352",
-          "author": "大眼仔~旭",
-          "description": "在摄影创作中，高 ISO 暗光拍摄、长曝光、夜景、室内抓拍等场景极易产生噪点，传统降噪工具普遍存在画面发糊、细 […]",
-          "link": "https://www.dayanzai.me/on1-nonoise-ai.html",
-          "publishedOn": "2026-11-08T16:28:19.000Z",
-          "wordCount": 889,
-          "title": "AI 智能降噪重塑暗光摄影 ON1 NoNoise AI 2027 v27.0.2.19466 中文版",
-          "imageUrl": null
-        },
-        {
-          "id": "http://www.dayanzai.me/?p=72703",
-          "author": "大眼仔~旭",
-          "description": "Personal Backup 6 中文版是一个用于将个人数据保存到任何目标文件夹的免费软件，由大眼仔旭提供中 […]",
-          "link": "https://www.dayanzai.me/personal-backup.html",
-          "publishedOn": "2026-11-08T16:26:04.000Z",
-          "wordCount": 1010,
-          "title": "来自德国的个人备份工具 Personal Backup 6.4.15.0 专业文件同步备份",
-          "imageUrl": null
-        },
-        {
-          "id": "http://www.dayanzai.me/?p=6948",
-          "author": "大眼仔~旭",
-          "description": "达芬奇视频调色软件 Design DaVinci Resolve Studio 21 中文版由大眼仔旭发布。D […]",
-          "link": "https://www.dayanzai.me/davinci-resolve.html",
-          "publishedOn": "2026-11-08T16:23:28.000Z",
-          "wordCount": 1123,
-          "title": "达芬奇视频调色软件 DaVinci Resolve Studio 21.2.0.6 x64 中文版",
-          "imageUrl": null
-        },
-        {
-          "id": "http://www.dayanzai.me/?p=42623",
-          "author": "大眼仔~旭",
-          "description": "驱动程序存储资源管理器 DriverStore Explorer 中文版由大眼仔旭发布。简单易用的软件，可让您 […]",
-          "link": "https://www.dayanzai.me/driverstore-explorer.html",
-          "publishedOn": "2026-11-08T16:23:08.000Z",
-          "wordCount": 939,
-          "title": "驱动程序存储资源管理器 DriverStore Explorer 1.0.75 中文多语免费版",
-          "imageUrl": null
         }
       ]
     },
@@ -1486,6 +1696,86 @@
       "feedUrl": "http://www.qiuquan.cc/feed",
       "siteUrl": "https://www.qiuquan.org",
       "articles": [
+        {
+          "id": "http://www.qiuquan.org/?p=6435",
+          "author": "QiuQuan",
+          "description": "星愿浏览器（Twinkstar Browser）,是一款方便，可靠，简洁且时尚的浏览器，针对大学生，年轻人的上网习惯，开发提高上网效率的酷炫功能。",
+          "link": "https://www.qiuquan.org/browser/twinkstar.html",
+          "publishedOn": "2026-12-07T16:10:35.000Z",
+          "wordCount": 1651,
+          "title": "星愿浏览器 Twinkstar 9.3.2000.2409（ Win7 ）（119内核）+ 12.1.2000.2612 Release（Win10）（144内核）",
+          "imageUrl": "https://www.qiuquan.org/wp-content/uploads/2024/11/Twinkstar-150x150.png"
+        },
+        {
+          "id": "http://www.qiuquan.org/?p=8508",
+          "author": "QiuQuan",
+          "description": "百度贴吧是以兴趣主题聚合志同道合者的互动平台，同好网友聚集在这里交流话题、展示自我、结交朋友。贴吧主题涵盖了娱乐、游戏、小说、地区、生活等各方面。",
+          "link": "https://www.qiuquan.org/androidsoft/teiba.html",
+          "publishedOn": "2026-12-07T16:09:29.000Z",
+          "wordCount": 1503,
+          "title": "安卓应用——百度贴吧 22.15.5.0 去广告内置模块优化版",
+          "imageUrl": "https://www.qiuquan.org/wp-content/uploads/2024/12/tieba-150x150.png"
+        },
+        {
+          "id": "https://www.qiuquan.org/?p=17331",
+          "author": "QiuQuan",
+          "description": "PDF Splitter Pro 是一款能够对PDF文件进行多种专业处理的软件，能够轻松对PDF文档进行各种分割，合并等多种操作。",
+          "link": "https://www.qiuquan.org/other/pdfsplitterpro.html",
+          "publishedOn": "2026-12-07T16:06:14.000Z",
+          "wordCount": 1482,
+          "title": "PDF文件分割 PDF Splitter Pro 6.1.0.106 中文直装特别版",
+          "imageUrl": "https://www.qiuquan.org/wp-content/uploads/2026/04/PDFSplitterPro-150x150.png"
+        },
+        {
+          "id": "http://www.qiuquan.org/?p=12251",
+          "author": "QiuQuan",
+          "description": "橘汁TV是一款专为电视端用户设计的影视盒子应用程序，旨在帮助用户轻松安装并享受丰富的影视资源。无论是热门电影、热播剧集还是经典动漫，橘汁TV都能为您提供海量佳作，带来极致舒适的观影体验。",
+          "link": "https://www.qiuquan.org/androidsoft/jvzhi.html",
+          "publishedOn": "2026-12-07T16:05:22.000Z",
+          "wordCount": 1533,
+          "title": "橘汁视频 3.0.8.0 去广告版 + 橘汁TV 3.0.2.7 去广告版",
+          "imageUrl": "https://www.qiuquan.org/wp-content/uploads/2025/07/jvzhi-150x150.png"
+        },
+        {
+          "id": "https://www.qiuquan.org/?p=17300",
+          "author": "QiuQuan",
+          "description": "CoolUtils Total Image Converter是一款操作简便的图片格式批量转换软件。该软件支持TIFF, JPEG, PSD, RAW （CRW, CR2, NEF, PEF, RAF, X3F, ORF, MRW）， PNG, BMP, PSD, TGA 等图片格式，支持裁剪、调整大小、添加水印和旋转功能。",
+          "link": "https://www.qiuquan.org/image/totalimageconverter.html",
+          "publishedOn": "2026-12-07T16:04:14.000Z",
+          "wordCount": 1571,
+          "title": "图片批量转换 Total Image Converter 8.5.0.371 直装特别版",
+          "imageUrl": "https://www.qiuquan.org/wp-content/uploads/2026/04/totalimageconverter-150x150.png"
+        },
+        {
+          "id": "https://www.qiuquan.org/?p=15329",
+          "author": "QiuQuan",
+          "description": "红果免费漫剧是一款免费看漫剧的平台，涵盖沙雕动画、悬疑探案、末世重生等多类型，满足用户不同的看剧口味。软件内置推荐榜、热播榜、新剧榜等榜单，为用户定时推送当下热门、新播漫剧，推荐榜还将根据用户的观看历史进行精准推荐，帮助用户更快找到爱看的同类型漫剧。",
+          "link": "https://www.qiuquan.org/androidsoft/hgmfmj.html",
+          "publishedOn": "2026-12-07T16:03:33.000Z",
+          "wordCount": 1550,
+          "title": "安卓应用——红果免费漫剧 7.4.7.32 解锁会员版",
+          "imageUrl": "https://www.qiuquan.org/wp-content/uploads/2026/01/hgmfmj-150x150.png"
+        },
+        {
+          "id": "http://bak.qiuquan.cc/?p=4227",
+          "author": "QiuQuan",
+          "description": "TeamViewer 是一个在任何防火墙和 NAT 代理的后台用于远程控制，桌面共享和文件传输的简单且快速的解决方案。为了连接到另一台计算机，只需要在 两台计算机上同时运行 TeamViewer 即可而不需要进行一个安装的过程。该软件第一次启动在两台计算机上自动生成伙伴 ID。只需要输入你的伙伴的 ID 到 TeamViewer，然后就会立即建立起连接。",
+          "link": "https://www.qiuquan.org/other/teamviewer.html",
+          "publishedOn": "2026-12-07T16:02:34.000Z",
+          "wordCount": 1664,
+          "title": "远程协助 TeamViewer 15.84.7 | 安装版 + 便携版 + 单文件版",
+          "imageUrl": "https://www.qiuquan.org/wp-content/uploads/2025/02/TeamViewer-150x150.png"
+        },
+        {
+          "id": "http://www.qiuquan.org/?p=11137",
+          "author": "QiuQuan",
+          "description": "大师兄影视是一款内容丰富、精彩纷呈的免费全能影视软件。用户通过该软件可以轻松浏览最新影视资讯、观看高清热播影视剧集，还可享受智能推荐功能，个性化推荐用户喜爱的影视作品。界面简洁友好，操作便捷流畅，支持在线看及离线下载，让用户随时随地畅享精彩影视内容。",
+          "link": "https://www.qiuquan.org/androidsoft/dashixiong.html",
+          "publishedOn": "2026-12-07T16:01:55.000Z",
+          "wordCount": 1510,
+          "title": "安卓影视——大师兄影视 4.5.1 去广告版 | 影视资源全聚合",
+          "imageUrl": "https://www.qiuquan.org/wp-content/uploads/2025/10/dashixiong-150x150.png"
+        },
         {
           "id": "http://bak.qiuquan.cc/?p=4190",
           "author": "QiuQuan",
@@ -1795,26 +2085,6 @@
           "wordCount": 2116,
           "title": "PotPlayer 1.7.23172 正式版 + 23183 测试版｜美化增强安装版 (禁止程序联网&禁止强制升级)",
           "imageUrl": "https://www.qiuquan.org/wp-content/uploads/2025/02/potplayer-150x150.png"
-        },
-        {
-          "id": "https://www.qiuquan.org/?p=18518",
-          "author": "QiuQuan",
-          "description": "万兴喵影App是一款国产视频剪辑软件，集智能语音转字幕、音乐卡点、专业级调色、绿幕抠像及关键帧动画等核心功能于一体，无论是视频编辑、音频处理，还是字幕动画、文字跟踪与特效滤镜，均能满足从入门到进阶的创作需求。其简洁直观的界面设计，让零基础用户也能轻松上手，快速掌握剪辑技巧。",
-          "link": "https://www.qiuquan.org/androidsoft/filmoraapp.html",
-          "publishedOn": "2026-11-08T16:03:11.000Z",
-          "wordCount": 1475,
-          "title": "安卓应用——万兴喵影 Wondershare Filmora 15.7.70 解锁专业版",
-          "imageUrl": "https://www.qiuquan.org/wp-content/uploads/2025/08/Filmora-150x150.png"
-        },
-        {
-          "id": "https://www.qiuquan.org/?p=16879",
-          "author": "QiuQuan",
-          "description": "XRecorder录屏大师是inshot软件公司的一款高清录屏工具，让您轻松录制超清无卡顿的视频录像，一键快速截屏。小巧便捷的悬浮窗让您摆脱繁琐的步骤，一键开启录制。录制高清视频、视频电话、捕捉精彩的游戏画面、游戏直播，让你不错过任何一个精彩瞬间。",
-          "link": "https://www.qiuquan.org/androidsoft/xrecorder.html",
-          "publishedOn": "2026-11-08T16:01:59.000Z",
-          "wordCount": 1486,
-          "title": "安卓应用——XRecorder 录屏大师 2.5.6.1 解锁专业版",
-          "imageUrl": "https://www.qiuquan.org/wp-content/uploads/2026/03/XRecorder-150x150.png"
         }
       ]
     }
