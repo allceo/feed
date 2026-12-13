@@ -6,6 +6,46 @@
       "siteUrl": "https://www.appinn.com",
       "articles": [
         {
+          "id": "https://www.appinn.com/pal98-hd/",
+          "author": "青小蛙",
+          "description": "一位独立开发者基于开源游戏引擎 SDLPal，推出了《仙剑奇侠传 98 柔情版》的第三方高清重制版，对游戏地图、人物、过场动画、仙术特效进行了大规模高清化改造，并提供了完整的游戏资源，支持 iOS、Android、macOS 和原生鸿蒙系统。 感谢 暮光红叶 同学的推荐。 还是当年的仙剑 这个名为",
+          "link": "https://www.appinn.com/pal98-hd/",
+          "publishedOn": "2026-12-13T09:06:47.000Z",
+          "wordCount": 2602,
+          "title": "28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/E4BB99E58991E5A587E4BEA0E4BCA0E9AB98E6B885E9878DE588B6E5AFB9E6AF94.jpg"
+        },
+        {
+          "id": "https://www.appinn.com/iterm2-3-7-10/",
+          "author": "青小蛙",
+          "description": "macOS 下著名的免费、开源终端工具 iTerm2 在 12 月 11 日发布了 3.7.10 正式版，以及同期的 3.7.11 Beta 1 测试版。 青小蛙更新之后，感受最明显的是三个变化：标签页可以显示更多信息（但是太大了）、垂直标签页支持搜索和分类，以及全新的设置界面。 丰富标签页（Ric",
+          "link": "https://www.appinn.com/iterm2-3-7-10/",
+          "publishedOn": "2026-12-13T08:17:12.000Z",
+          "wordCount": 2591,
+          "title": "iTerm2 3.7.10 更新：更丰富（大）的标签页信息、新垂直标签页，以及全新的设置界面",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/iTerm2-E69BB4E696B0-E69BB4E4B8B0E5AF8CE79A84E6A087E7ADBEE9A1B5.jpg"
+        },
+        {
+          "id": "https://www.appinn.com/strata-0-2-30/",
+          "author": "青小蛙",
+          "description": "青小蛙在今天 Strata 0.2.30 更新后，准备试试 Qwen4-35B-A3B 的新量化模型时，突然发现下载地址居然变成了 cdn-lfs-cn-1.modelscope.cn，并且多线程下载，速度直接跑满带宽，起飞啦。@Appinn 好家伙，Strata 已经支持魔搭社区（ModelSco",
+          "link": "https://www.appinn.com/strata-0-2-30/",
+          "publishedOn": "2026-12-13T07:28:36.000Z",
+          "wordCount": 2898,
+          "title": "Strata 0.2.30 更新：支持魔搭社区国内下载源，下载大模型时无需代理，速度起飞",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/Strata-E69BB4E696B0-E694AFE68C81-ModelScope.jpg"
+        },
+        {
+          "id": "https://www.appinn.com/portable-markdown/",
+          "author": "青小蛙",
+          "description": "Portable Markdown（简称 PMD）是一种新的开放文档格式，它试图将 Markdown 的简单易读、PDF 的精确排版，以及 Word 文档的可编辑性融为一体。@Appinn 这是一个 .pmd 文件，它本身就是一个 UTF-8 纯文本文件，里面可以同时保存正文、图片、字体、样式、页面",
+          "link": "https://www.appinn.com/portable-markdown/",
+          "publishedOn": "2026-12-12T14:29:20.000Z",
+          "wordCount": 2702,
+          "title": "Portable Markdown：一种新的开放文档格式，让 Markdown 拥有 PDF 的排版能力、Word 的编辑能力",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/Portable-Markdown-E8BF9EE68EA5-PDF-E4B88E-Word.jpg"
+        },
+        {
           "id": "https://www.appinn.com/tencent-cloud-261212/",
           "author": "青小蛙",
           "description": "腾讯云开启了 12.12 秒杀狂欢活动，价格给力，.xyz 域名免费、轻量应用服务器 58 元/年起。部分产品需要蹲点抢购，大多数可以直接购买。 活动地址 腾讯云 12.12 秒杀狂欢 应该有返利，链接来自腾讯云后台生成 截止 2026年12月31日 23:59:59 .xyz 域名免费 .xyz",
@@ -357,6 +397,26 @@
       "feedUrl": "http://www.woshipm.com/feed",
       "siteUrl": "https://www.woshipm.com",
       "articles": [
+        {
+          "id": "https://www.woshipm.com/?p=6509600",
+          "author": "Aine",
+          "description": "当用户从“查快递”转向“把事搞定”，给旧产品套个 Chat UI 显然走不通。快递100 用数智图谱打底，把能力拆成 CLI、Skill、MCP 三层原子化封装，再以“果宝”Agent 落地三端。本文复盘了从固定 workflow 转向自进化 loop 的真实踩坑与三条核心思考。\n\n在 2026 AI产品大会企业实践专场中，快递100产品与研发中心总监李朝明带来了题为《从数智图谱到经营 Agent：AI 如何重构快递物流》的现场分享。\n在 35 分钟的分享里，李朝明围绕用户需求从“信息透明”走向“服务确定性”的演变，系统复盘了快递物流网络数智图谱、AI-Ready 原子化能力、专业 Agent“果宝”的三端落地、从 workflow 转向自进化 loop 的踩坑，以及面向外部 Agent 生态的底层思考。\n以下内容基于嘉宾分享整理，供大家参考：\n为什么给旧产品套一个 Chat UI 走不通？\n今天我主要跟大家分享这几年我们在 AI 实践中的一些真实过程。很多事情不只是重新做一个 AI 产品，而是把原来的产品推进 AI 化，这个过程中积累了一些自己的做法，希望能对大家有所参考。\n快递100的起点源自金蝶一些客户的需求。\n当时很多企业里都有专门的跟单员，靠人工跟踪、了解每一票货的物流状态，整个过程既没信息化也没数字化。所以我们早期解决的核心问题就是快递物流信息的透明性，提供物流查询、轨迹跟踪和状态通知。\n但走到今天，情况变了。\n\n大家随处查快递，各个电商平台也都有快递物流信息。用户更关心的是：当我寄快递时，怎么保证服务的确定性？就像我们点外卖一样，你能确定快递员什么时候来取你的快递、什么时候把它发走，出了问题也有人处理。用户的诉求已经从过去把数据拿过来给我看，变成了帮我把这件事搞定——用哪家快递公司寄件最合适、快递员啥时上门取件、、出了问题怎么办。\n过去解决透明性问题，做好界面…",
+          "link": "https://www.woshipm.com/pd/6509600.html",
+          "publishedOn": "2026-12-13T04:22:15.000Z",
+          "wordCount": 1019,
+          "title": "为什么快递100不再只做一个App，而是转向 AI 可调用的快递物流基础设施？",
+          "imageUrl": "https://image.woshipm.com/wp-files/2026/12/Bzq6vo4BdnI8soU19AEa.jpeg"
+        },
+        {
+          "id": "https://www.woshipm.com/?p=6509441",
+          "author": "疏桐to b运营",
+          "description": "产品上线不等于上市成功。当每个团队都完成了自己的任务，却没人对从上市到收入的全链路负责时，GTM 就已经失败了。本文拆解 B 端产品 GTM 的四层框架：六个职能如何分工、八条工作流如何落地、阶段责任矩阵如何避免遗漏、资源投入如何匹配发布级别，帮你把产品、市场、销售和交付接到同一个商业目标上。\n\n你们公司上一次发布新产品或新版本，从上市推广到拿到第一个有效商机，用了多久？\n产品上市前，销售接受了培训。\nSales Kit、产品介绍、竞品对比、销售话术，一样不少。市场策划了发布活动，产品完成了功能上线。\n看起来，该准备的都准备好了。\n但产品真正进入市场之后，事情往往不是这样。\n销售发现，客户对新产品的兴趣不低，但真正进入采购流程的并不多。\n更麻烦的是，销售团队内部对产品价值的理解也不一致。有人强调功能，有人强调技术优势，却很难说清楚一件事：客户为什么现在就要买。\n市场活动带来了不少线索。\n但其中有多少真正符合目标客户画像？哪些行业、哪些客户场景的转化效果更好？下一步又该往哪里加码？\n几个月后，管理层想复盘：这次新产品业绩表现，究竟怎么样？\n曝光量有，线索数有，销售跟进情况也有。\n但从目标客户触达、商机转化，到最终签约和收入贡献，整条链路是否达到预期——很难得到一个完整的答案。\n看起来，每个团队都完成了自己的工作。\n产品按计划上线，市场完成了推广，销售拿到了赋能材料，交付也做好了服务准备。\n但问题恰恰在这里。\n每个团队都在完成自己的任务，却没有人对产品从上市到产生收入的整件事负责。\n\n我越来越觉得，B 端产品上市出问题，很少是某一个环节完全没做，更多是十几件事情没有在正确的时间准备好。\n这也是为什么，产品上线不等于产品上市成功。\n真正的 GTM（Go-to-Market），不是办一场发布会，也不是让市场部做一套宣传物料，而是把产品、市场、销售和交付接到同一个商业目标上。\n这篇文…",
+          "link": "https://www.woshipm.com/share/6509441.html",
+          "publishedOn": "2026-12-13T03:09:08.000Z",
+          "wordCount": 1089,
+          "title": "万字拆解B端 GTM：从产品上市到商业化增长的完整链路",
+          "imageUrl": "https://image.woshipm.com/2026/12/12/9ef57ea0-f5f9-11f1-ab62-00163e4b86a1.png"
+        },
         {
           "id": "https://www.woshipm.com/?p=6509460",
           "author": "张艾拉",
@@ -1631,6 +1691,16 @@
       "siteUrl": "https://www.iplaysoft.com",
       "articles": [
         {
+          "id": "https://www.iplaysoft.com/?p=6669",
+          "author": "X-Force",
+          "description": "很多人的主力机是 Windows 系统，想要体验或使用 macOS 平台的软件，过去的虚拟机很难流畅模拟运行 Mac 系统，基本只能是买一台 Macbook 或折腾安装 “黑苹果”系统。\n现在的 AI 发展简直像开挂一样，除像《塞尔达：时之笛》、《GTA6》独占主机游戏移植 PC 版成为可能，软件架构的虚拟化也获得了跃进式进步。最近一个“黑科技”般的开源项目 WSM，不再需要折腾黑苹果，直接就能在 Windows 11 系统上安装和运行 Mac 应用软件，非常哇塞……\n「 前往查看原文.... 」\n异次元还有这些值得一看：\n\nVirtualBox 7.2 最新虚拟机软件下载 - 免费开源跨平台 (支持 Win/Mac/Linux 安装多系统)\nWin11 安卓子系统 (WSA) 安装包教程 - 电脑运行 Android 手机应用 / 安装 APK 方法\n最新 Parallels Desktop 27 虚拟机激活码史低！在 Mac 上流畅运行 Win11 系统和软件\n最新 Windows 11 ARM 系统原版 ISO 镜像下载 - 支持苹果 M 芯片 Mac 安装 (PD 虚拟机)\n\n异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣",
+          "link": "https://www.iplaysoft.com/wsm.html",
+          "publishedOn": "2026-12-12T18:01:51.000Z",
+          "wordCount": 1627,
+          "title": "Windows 直接跑 macOS 软件！开源免费 WSM 子系统 (不用买 Mac / 不折腾黑苹果)",
+          "imageUrl": "https://img.iplaysoft.com/wp-content/posts/6669/wsm.jpg"
+        },
+        {
           "id": "https://www.iplaysoft.com/?post_type=xpost&p=6667",
           "author": "X-Force",
           "description": "现在很多音乐 App，包括 QQ 音乐，打开后根本不像个播放器，反而像个臃肿大杂烩：直播、商城、社区、活动入口一层接一层。你只想纯粹地听首歌，但无时不刻不被其他东西干扰。\n\nQQ 音乐 VIP 会员优惠\n网易云音乐 VIP 会员优惠\n如果你早就受够了这种臃肿体验，最近有个好消息：真正的「QQ 音乐简洁…… \n「 前往查看原文.... 」\n\n异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣",
@@ -1837,6 +1907,86 @@
       "feedUrl": "http://www.dayanzai.me/feed",
       "siteUrl": "https://www.dayanzai.me",
       "articles": [
+        {
+          "id": "http://www.dayanzai.me/?p=35875",
+          "author": "大眼仔~旭",
+          "description": "在游戏、影视动画、虚拟人、数字时尚领域，逼真的服装一直是角色资产制作里难度很高的一环。依靠手工雕刻很难自然还原 […]",
+          "link": "https://www.dayanzai.me/marvelous-designer.html",
+          "publishedOn": "2026-12-12T16:38:14.000Z",
+          "wordCount": 934,
+          "title": "CG 服装设计软件 Marvelous Designer 2026.0.315 x64 中文多语免费版",
+          "imageUrl": null
+        },
+        {
+          "id": "http://www.dayanzai.me/?p=72027",
+          "author": "大眼仔~旭",
+          "description": "在办公中，高效的文件管理能力是提高工作效率的关键。Double Commander 中文版作为一款开源的双窗格 […]",
+          "link": "https://www.dayanzai.me/double-commander.html",
+          "publishedOn": "2026-12-12T16:35:51.000Z",
+          "wordCount": 960,
+          "title": "开源双窗格文件管理器 Double Commander 1.2.12 中文便携版",
+          "imageUrl": null
+        },
+        {
+          "id": "http://www.dayanzai.me/?p=72145",
+          "author": "大眼仔~旭",
+          "description": "文件共享已成为互联网用户之间交换数据的常见方式之一。BitTorrent 协议，以其高效的分布式文件共享机制， […]",
+          "link": "https://www.dayanzai.me/tixati.html",
+          "publishedOn": "2026-12-12T16:34:11.000Z",
+          "wordCount": 975,
+          "title": "免费群组 BitTorrent 客户端 Tixati 3.45.1 中文绿色便携版",
+          "imageUrl": null
+        },
+        {
+          "id": "http://www.dayanzai.me/?p=4793",
+          "author": "大眼仔~旭",
+          "description": "开源 Windows 10/11 系统优化工具 Optimizer 中文版由大眼仔旭整理发布。全新的 Wind […]",
+          "link": "https://www.dayanzai.me/optimizer.html",
+          "publishedOn": "2026-12-12T16:32:55.000Z",
+          "wordCount": 849,
+          "title": "开源 Windows 10/11 系统优化工具 Optimizer 17.3 中文多语免费版",
+          "imageUrl": null
+        },
+        {
+          "id": "http://www.dayanzai.me/?p=7792",
+          "author": "大眼仔~旭",
+          "description": "开源免费图像处理软件 Chasys Draw IES Artist 中文版由大眼仔旭发布。作为 IES 套件的 […]",
+          "link": "https://www.dayanzai.me/chasys-draw-ies.html",
+          "publishedOn": "2026-12-12T16:29:40.000Z",
+          "wordCount": 978,
+          "title": "开源免费图像处理软件 Chasys Draw IES Artist 5.44.01 中文多语免费版",
+          "imageUrl": null
+        },
+        {
+          "id": "http://www.dayanzai.me/?p=74",
+          "author": "大眼仔~旭",
+          "description": "开源免费个人财务管理工具 Money Manager Ex 中文版由大眼仔旭发布。Money Manager  […]",
+          "link": "https://www.dayanzai.me/money-manager-ex.html",
+          "publishedOn": "2026-12-12T16:25:35.000Z",
+          "wordCount": 920,
+          "title": "开源免费个人财务管理工具 Money Manager Ex 1.9.5 + x64 中文免费版",
+          "imageUrl": null
+        },
+        {
+          "id": "http://www.dayanzai.me/?p=3189",
+          "author": "大眼仔~旭",
+          "description": "显卡超频工具 GPU Tweak III 中文版由大眼仔旭发布。说到显卡的超频工具大家都可能会先想到微星的 A […]",
+          "link": "https://www.dayanzai.me/asus-gpu-tweak.html",
+          "publishedOn": "2026-12-12T16:23:47.000Z",
+          "wordCount": 892,
+          "title": "华硕显卡超频工具 GPU Tweak III 2.2.4.3 x64 中文多语免费版",
+          "imageUrl": null
+        },
+        {
+          "id": "http://www.dayanzai.me/?p=33593",
+          "author": "大眼仔~旭",
+          "description": "谷歌浏览器 Google Chrome 中文版由大眼仔旭发布。谷歌浏览器，是一个由 Google（谷歌）公司开 […]",
+          "link": "https://www.dayanzai.me/chrome.html",
+          "publishedOn": "2026-12-12T16:22:11.000Z",
+          "wordCount": 886,
+          "title": "谷歌浏览器 Google Chrome 159.0.8140.0 + x64 中文企业版下载",
+          "imageUrl": null
+        },
         {
           "id": "https://www.dayanzai.me/?p=76869",
           "author": "大眼仔~旭",
