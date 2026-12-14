@@ -2,10 +2,606 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://allceo.github.io/feed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-13T11:51:44.971Z</updated>
+    <updated>2026-12-14T12:38:17.721Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://allceo.github.io/feed/index.html"/>
     <link rel="self" href="https://allceo.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[微信上线「方言转文字」，曾一度被造谣抹黑]]></title>
+        <id>https://www.woshipm.com/?p=6510254</id>
+        <link href="https://www.woshipm.com/ai/6510254.html"/>
+        <updated>2026-12-14T10:55:53.000Z</updated>
+        <summary type="html"><![CDATA[微信上线「方言转文字」，支持西南官话、闽方言、湘方言、粤方言等 14 类方言，覆盖 24 个省级行政区里的 171 个城市。比功能本身更值得看的是背后那场持续多年的方言采集。
+
+微信，终于把「方言转文字」功能上线了。
+
+爸爸、妈妈给我发的语音。
+终于可以转文字了。
+
+据微信派消息：
+微信「可方言转文字」能力已支持包括西南官话、闽方言、湘方言、粤方言、客家官话等 14 类方言。
+覆盖了浙江、安徽、福建等 24 个省级行政区内的 171 个城市或地区。
+并仍在持续迭代。
+
+我甚至一度，把这个全国各地方言转成文字，定位为微信最难啃的问题之一。
+
+为什么这么说，继续往下看
+对于微信来说，最难的问题是什么？
+可能有人觉得是在 AI 时代，微信 AI 化。
+比如大家寄予厚望的微信 AI 小微。
+
+这个用户体量最大、功能最复杂的全面应用，要进行 AI 化。
+几乎所有微信中业务都需要融入 AI 助手小微，历史包袱很重、兼容性很多。
+这确实很难。
+但整体来说，还是属于自主可控、可支配的。
+我个人觉得，微信最新上线的一个功能：方言转文字。
+
+可以说是最难啃的一个骨头。
+方言转文字，不在于功能复杂度，而在于分散、多样、不可控的方言，要准确地识别出来。
+这太难了。
+为何这么说，看到后面，就会知道。
+目前，这个功能，最近在灰度测试中。
+先来实操体验下。
+1 方言转文字功能
+之前，在收到用户发的语音后，会出现「转文字」按钮。
+
+现在，微信如果识别到收到的语音是方言，后面会出现「可方言转文字」。
+点击可将方言转成文字呈现。
+如果你觉得翻译的文字，不准确。
+可以点击后面的「帮助改进」按钮，进行纠正。
+
+点击「帮助改进」，会进入改进页面。
+可编辑、纠正转成的文字，进行提交。
+
+这样，微信通过用户反馈行为，来帮助微信读懂、准确转译方言。
+或者说，通过「帮助改进方言」来训练模型，来提升方言转译成文字的准确率。
+…]]></summary>
+        <author>
+            <name>产品笔记</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[企业 AI 转型第一课：如何选出最值得做的业务？]]></title>
+        <id>https://www.woshipm.com/?p=6510238</id>
+        <link href="https://www.woshipm.com/ai/6510238.html"/>
+        <updated>2026-12-14T10:54:57.000Z</updated>
+        <summary type="html"><![CDATA[一家家具公司里，客服部想上 AI 客服，理由是安装问题半天没人回，质量部想用 AI 查返修，预算却只够做一个。选错的代价不是那笔钱，而是把一个本来就萎缩的业务彻底做死。
+
+上周被一家家具公司老板“白嫖”了几天，只吃了饭，并没拿到咨询顾问费，这是常态，但他们的场景挺有意思，我倒是觉得很适合拿出来讨论，这里的核心命题是：
+到底什么业务/部门应该优先做 AI 转型？
+
+他们的情况是，客服部想上 AI 客服，理由是用户遇到安装问题，半天等不到回复，干脆就退了；质量部也想用 AI，理由是有些产品反复出问题，至今没查清原因。
+如果预算只够做一个，你是老板，这笔钱给谁？
+这里大家千万不要笑笑就算了或者觉得不可思议，这种类型的事情其实是很多公司真实可能会发生的：内容团队想用 AI 提效、投流部门也想做、销转部门当然也想做，那这个时候先重点关注谁？
+如果是预算充足的情况下，当然是全局拉通、统一设计，这是最优解。
+
+但对于很多偏传统的企业，他们是没有信心和执行力来做这件事的，他们一定要看到成功案例，并且成功案例要很清晰明了怼到眼前，他们才会所有松动。
+另一方面，这批所谓大老板“很抠”！什么意思呢？他们会愿意花 1 万跟你吃喝玩乐，但不会愿意给 1 千作为顾问费用，很神奇的算账模式…
+所以这里的问题反而变成了：什么业务/部门/项目做 AI 转型最容易拿到成绩，什么业务做 AI 转型容易被坑进去。
+什么业务适合先做
+还是先说案例，我当时建议的是让这家企业把最近一批退货单拿出来看。
+如果大量用户卡在安装环节，一些指导、图示就可能挽回订单，客服值得先做；如果退货集中在特定产品、特定场景，就该优先查质量问题。
+但事实上我们擅长的是 AI 客服板块，所以我就建议先做 AI 客服了，这里也体现出一个巨大问题：
+我们做 AI 专项的时候很容易出现，我们会做什么就跑去做什么，而不是什么需要就先做什么
+
+所以到底…]]></summary>
+        <author>
+            <name>叶小钗</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[从 201 斤减到 128 斤，我平时是怎么拿手机 AI 管住嘴的]]></title>
+        <id>https://www.woshipm.com/?p=6510232</id>
+        <link href="https://www.woshipm.com/ai/6510232.html"/>
+        <updated>2026-12-14T10:53:07.000Z</updated>
+        <summary type="html"><![CDATA[118 天从 201 斤减到 128 斤，靠的不是意志力，是两台免费工具：蚂蚁阿福连着体脂秤记三餐，Kimi 负责看图算热量。他自己提醒，这个速度太快，一周掉一斤左右才稳。
+
+上一篇《不完全减肥指南》开源的文章发出去以后，评论区有位朋友留了三个字：对比照。
+我回她说，可惜了，最胖的时候没拍照片，那时候太自卑了。
+说实话，八月份我两百多斤的时候，见到镜头躲都来不及，所以现在翻手机相册，这四个月留下来最多的，就是体脂秤的截图，还有每天吃饭前拍的那些饭菜。
+顺便跟大家更新一下最新进度。
+
+十月底写完指南那会儿，我是 74.65 公斤。这一个多月我还在继续，12 月 8 号早上站上秤，64.00 公斤，也就是 128 斤。BMI 20.7，体脂秤上显示的体脂率是 14.2%，两个数都进了标准区间。
+从 8 月 12 号的 100.80 公斤算起，118 天，一共掉了 73.6 斤。
+
+在接着看下去之前，我还是得先多嘴提醒一句：
+国家卫健委《成人肥胖食养指南（2024年版）》建议的合理速度是一个月减 2 到 4 公斤。我这个速度太快了，掉下来的重量里也带着水分，中间我也没去医院查过各项指标。
+所以，大家看个参考就行，真要自己减，一周掉一斤左右最稳。
+后台经常有朋友问我，减肥这几个月，平时到底是怎么拿 AI 帮忙控饮食的。
+我是个很怕麻烦的人，手机里一直就固定用两样东西：
+蚂蚁阿福连着我的体脂秤，用来记每天三餐吃了什么；
+平时查食物热量、看配料表、拿不准一顿饭该怎么吃的时候，我就顺手点开 Kimi，它的识图很准，分析得也到位。两个都是直接用免费版，没花过钱。
+很多人刚拿 AI 减肥，第一反应是打开对话框说：“我想减肥，帮我排一份一周食谱。”
+我最开始也试过，结果发现根本没法照着吃…
+因为，AI对我们的了解太有限了。它不知道你早上赶时间路过哪家早点摊，也不知道你晚上回家桌上摆着什么菜，列…]]></summary>
+        <author>
+            <name>Simonlin</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[来感受一下GPT-6.3 Astra迭代持续24小时的视觉盛宴吧。]]></title>
+        <id>https://www.woshipm.com/?p=6510236</id>
+        <link href="https://www.woshipm.com/ai/6510236.html"/>
+        <updated>2026-12-14T09:58:40.000Z</updated>
+        <summary type="html"><![CDATA[为了把三个 3D 项目推到极限，他买了一台 128G 内存的 M5 Max，又凑出 6 张卡的云端渲染矩阵，让 GPT-6.3 Astra 连跑近 24 小时，复原圆明园、北宋汴京和太空电梯。
+
+上周六凌晨，GPT-6.3 Astra发布。
+我也发了一篇文章，没想到也小爆了一下，被转发了将近5万次。
+而在文章中，我放了两个当时让我感受到非常震撼的案例，一个《清明上河图》、一个《流浪地球》。
+因为当天时间非常有限，所以当时，在《清明上河图》中，甚至连人都没有，是纯粹的空城。
+
+《流浪地球》的案例也远没有到我心中的精细度和镜头标准。
+
+所以，我当时说，再给我两天的时间。
+于是，这两天里，为了更好的玩3D，更好的发挥出GPT-6.3 Astra大人的建模和调试极限，我反手买了一台128G内存的M5 Max来献给GPT-6.3 Astra大人使用。
+
+又走雷劈5协议，为它配了一个外接的4T固态硬盘，支持住了大人的存储需求。
+同时为了帮助Astra大人加速渲染，又跟我家里的5080显卡组了本地渲染节点，但是还是慢，于是又去云上租了2台5090，又用订阅Gemini Ultra送的会员福利，去Colab上又租了一台Pro 6000和一台L4，组成了6卡的渲染矩阵，来为Astra大人提供渲染算力支持。
+于是，在这2天里，把所有的硬件搞完然后装上，再加因为我3个项目并行，所以又优化完了Blender的建模和调度速度，最终从周日凌晨1点左右，又开始进行了一轮全新的迭代。
+分别是3个项目：
+复原1860年被焚毁前的圆明园、重现《清明上河图》中繁华的北宋汴京、复刻《流浪地球2》中经典的太空电梯片段。
+
+在GPT-6.3 Astra大人跑了近24个小时之后，我觉得差不多，可以向大家展示一下GPT-6.3 Astra在建模和渲染上，24小时可做的极限了。
+当然，我相信，再给他一周时间，那个效果必然会…]]></summary>
+        <author>
+            <name>数字生命卡兹克</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[烧掉6亿token，我决定开源1个专为GPT 6.3 Astra而生的3D PPT Skill]]></title>
+        <id>https://www.woshipm.com/?p=6510234</id>
+        <link href="https://www.woshipm.com/ai/6510234.html"/>
+        <updated>2026-12-14T09:57:54.000Z</updated>
+        <summary type="html"><![CDATA[烧掉 6 亿 token 之后，他把 3D PPT 的做法开源成了一个 Skill。真正起作用的是 GPT-6.3 Astra 的两项新能力：能连续跑 24 小时的持续模式，和能看自己录的视频、听里面声音的原生音视频感知。
+
+这两天基本上我就光被GPT-6.3 Astra刷屏了。
+X上满屏都是Blender搓出来的大建筑。我虽然没有狠心买几台Mac Studio来专门跑3D，但烧了6亿token还是摸出了不少门道，在原来的笔记本电脑上也是可以跑出来高精度的3D建模，而且真的没有人觉得6.3 Astra超级无敌螺旋爆炸适合用来做3D类的PPT吗？就是前段时间有人内测到Opus5.6后很刷屏的那个PPT，长这样，
+35秒那个突破天际的直线，我至今印象非常深刻。
+其实在6.3 Astra发出来之前我就已经在做一个carl-3d-ppt的Skill了，奈何受限于模型能力，就算是用Opus5.5的high模型也是跑不出来一样的效果，当然这版效果还因为建模的技术栈有问题，精度没那么高，后面我会专门说到。
+6.3 Astra的各项指标我估计这两天都看腻了，我就用一段话直接带过。
+
+这次6.3 Astra上下文是105万Token，知识截止到2026年5月18日，API价格没涨，还是每百万输入8刀输出40刀，默认和快速模式提速25%，最出名的应该就是6.3 Astra的省token特性让它的额度是6.2时代的3倍。
+然后真正影响3D PPT最终精度的，就是这次新加的两项机制。
+一个是Codex推理档位旁多出来的无限符号 ∞，持续模式Persistent，能围绕单个复杂任务自己连续干活最长24小时。
+另一个是原生音视频感知。用大白话讲，以前写动画代码的模型半瞎全聋，写完Three.js最多截几张静帧看字有没有遮挡，动起来卡不卡、穿没穿模、声音跟画面对没对上，基本上是两眼一抹黑的程度。现在6.…]]></summary>
+        <author>
+            <name>卡尔的AI沃茨</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[机器越跑越快，人反而更需要知道要往哪跑。]]></title>
+        <id>https://www.woshipm.com/?p=6510227</id>
+        <link href="https://www.woshipm.com/ai/6510227.html"/>
+        <updated>2026-12-14T09:56:13.000Z</updated>
+        <summary type="html"><![CDATA[GPT-6.3 Astra 上线后朋友圈一片「要失业了」。回到 1882 年，电进工厂之后效率也没立刻涨，因为车间里还装着蒸汽时代的天轴。产能先拉满，方向的问题才会浮出来。
+
+12 月 11 号，GPT-6.3 Astra 上线。
+这几天的朋友圈基本被它占满了。原生音视频理解，Codex 里的持久模式能连着跑 24 小时，服务速度比上一代快了 25%，API 价格跟 6.2 一样，没涨。
+有个朋友把发布说明转给我，后面跟了一句，太狠了，这回是真的要失业了。。。
+这种慌我特别理解。房贷要还，绩效要交，谁也不是活在论文里的人。
+我看着那句话，冒出来的不是慌，是一种很熟悉的感觉。
+
+这个剧本，我好像在哪见过。
+每一次技术革命，先解决的都是产能
+回到一百多年前。
+1882 年，电开始进工厂。当时的人也觉得要变天了。电比蒸汽干净，比蒸汽好控制，怎么看都该是一场效率革命。
+结果没有。
+工厂里装的还是蒸汽机时代的天轴，一根贯穿整个车间的大铁轴，靠皮带把动力分到每台机器上。老板一边花钱买大电机，一边还得让电机去迁就那根天轴。两个东西天生不合，装上去以后，成本涨了，效率没动。
+这一等，就是将近四十年。
+刘润在今年那场年度演讲里讲了这段，他给了一个说法，AI 是个伟大的孤儿。技术刚出生的时候都长不大，不是它不行，是周围的系统还没为它重做一遍。
+他还给了两个数字，78% 的企业说自己在用 AI，83% 的企业说对生产率没什么影响。
+这两个数字摆在一起，特别有意思。
+所以每一次技术革命，第一步解决的从来都是产能。蒸汽机是，电力是，计算机是，移动互联网也是。先把单位时间的产出拉上去，再谈别的。
+这个顺序，一百多年没变过。
+AI 现在站的位置，就是当年那台刚搬进车间的大电机。它已经把单点的能力推到了一个很夸张的程度，写代码、读长文档、看视频、连着跑一整天的任务。可它还没有真正改变大多数组织的产出方式，…]]></summary>
+        <author>
+            <name>产品老高</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[清华校友做无线脑机接口获a16z领投，累计融资2.65亿美元，让失语者重新开口]]></title>
+        <id>https://www.woshipm.com/?p=6510223</id>
+        <link href="https://www.woshipm.com/ai/6510223.html"/>
+        <updated>2026-12-14T09:34:54.000Z</updated>
+        <summary type="html"><![CDATA[UCSF 神经外科主任 Eddie Chang 和器械工程师 Peng Cong 创办的 Kaon 亮相，累计融资 2.65 亿美元，a16z 领投。首款产品把记录装置完整植入体内，靠无线传出信号，帮失语者重新开口。
+
+“大脑比天空更辽阔。”——艾米莉·狄金森
+
+2023 年，加州大学旧金山分校（UCSF）公开了一段实验视频——中风后失去日常说话能力的 Ann 坐在电脑前，没有发出声音，屏幕上的数字分身却能开口。连接电脑的不是麦克风，而是一根从头部接口引出的线：它把脑表面电极记录到的活动交给模型，由电脑判断她正在尝试说什么。
+
+语音解码实验，UCSF
+三年后，参与这项研究的 UCSF 神经外科主任 Eddie Chang，把无线版本变成了一家公司的首个产品方向。2026 年 12 月 9 日，他和医疗器械工程师 Peng Cong 创办的 Kaon 正式亮相，披露累计融资 2.65 亿美元，由 a16z 和 UC Investments 领投。参投者包括 Cerberus、Radical Ventures、Blue Owl Healthcare Opportunities，以及英特尔 CEO 陈立武。
+
+Peng Cong（左）和 Eddie Chang（右）
+
+Chang 在创立说明里把第一款设备的用途限定在帮助失去说话能力的人恢复沟通。与 UCSF 那套靠线缆连接电脑的研究系统相比，Kaon 要把记录装置完整植入体内，通过无线方式传出信号。公司把首批临床研究的启动时间放在 2027 年，前提是取得监管许可。
+从五十个词到一段对话
+这条产品路线的起点，是 Chang 在神经外科手术里反复见到的一种现象。做清醒手术时，医生会让患者数数或给图片命名，借此辨认手术中应避开的语言区域。有时电刺激落到一个特定位置，患者讲到一半的话会突然停下；刺激结束，患者又能接着说。Chang 后…]]></summary>
+        <author>
+            <name>有新Newin</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GPT-6.3 Astra深度评测：从抽象推理到三维创作，模型开始自己检查作品]]></title>
+        <id>https://www.woshipm.com/?p=6510204</id>
+        <link href="https://www.woshipm.com/ai/6510204.html"/>
+        <updated>2026-12-14T09:30:04.000Z</updated>
+        <summary type="html"><![CDATA[这轮 GPT-6.3 Astra 的看点不是跑分，而是它能把感知、推理和执行放进同一个任务：先理解图像和视频里的事件，再写程序做出三维场景，跑完之后自己检查效果继续改。
+
+这一轮 GPT-6.3 Astra 最有意思的地方，不是又多了几个跑分，而是模型开始把感知、推理和执行放进同一个任务里。它可以先理解图像、声音和视频里的事件，再写程序把分析结果做成网页、三维场景或交互式回放，并根据运行后的效果继续调整。
+这会改变评测模型的方式。只问它能不能生成一段代码已经不够，还要看它是否理解任务的空间关系、时间顺序和验收条件，能否在第一版不理想时继续改完。下面的测试覆盖抽象推理、离线三维网页、模型重建、视觉设计和真实视频分析，重点不是挑选漂亮截图，而是检查模型如何处理复杂任务里的连续约束。
+
+抽象推理：先理解定理在说什么
+第一组测试没有直接给数学公式，而是使用自然语言描述数学定理，再要求模型推理、分类，并说明这些定理背后的概念关系。测试重点不在计算速度，而在于模型是否能理解一个数学结论为何成立、它和相邻概念有什么边界。
+这类题目分成三个阶段：把符号化表达改写成白话描述；让模型针对大量描述进行归类和推理；再通过预先设计的评分方法检查它的解释是否真正落在问题上。此前多款模型在这类测试中表现一般，常见问题是会复述术语，却无法建立概念之间的关系。
+GPT-6.3 Astra 在部分样题中给出了接近人工判定路径的分类方式，还主动写出了交换积分和求和所需的公式。单个例子不能代替完整 benchmark，但它至少说明模型没有只沿着关键词匹配，而是在追踪题目所要求的数学结构。
+
+这类能力特别容易被夸大。模型能解释几个抽象题目，并不等于它已经掌握数学研究。要判断是否可靠，仍需扩大题集、隐藏题目来源，并把每一步推导交给领域专家复核。对于开发任务而言，抽象推理的价值更现实：模型如果能先理解约束和概念边界，后…]]></summary>
+        <author>
+            <name>易安说AI</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[一家中国 AI 音乐公司，没有照着 Suno 做产品，却做到了月收入200万美元]]></title>
+        <id>https://www.woshipm.com/?p=6510195</id>
+        <link href="https://www.woshipm.com/chuangye/6510195.html"/>
+        <updated>2026-12-14T09:29:36.000Z</updated>
+        <summary type="html"><![CDATA[一家叫 ACE Studio 的中国 AI 音乐公司，不做面向大众的生成器，只解决专业制作人「换个声音唱我的歌」这件事。今年 7 月月收入接近 200 万美元，约九成收入来自海外市场。
+
+如果你是一位音乐制作人，刚刚写完一首歌，想找一个声音比较干净、有一点少年感的男歌手录个小样，但手边暂时没有合适的人选，你会怎么办？
+以前，你可能要自己先唱一遍，或者找熟悉的歌手帮忙录一版。
+如果制作方对其中几句歌词不满意，或者觉得副歌部分的情绪不太对，还得重新约时间录音。
+现在用 Suno 也能生成一首歌，但你已经有了自己写好的旋律和编曲，并不希望 AI 重新创作一首歌。
+你只是想听听，自己写的这首歌，换一个声音唱出来到底是什么样子。
+
+一家叫 ACE Studio（https://acestudio.ai/）的中国 AI 公司，最早做的就是这件事。
+
+今年7月，创始人郭靖在接受采访时透露，公司的月收入已接近 200万美元。
+9月，公司完成了近 4,000万美元的新一轮融资，约90%的收入来自海外市场。到10月，媒体披露其付费用户已经达到约 10万。
+这家公司过去几年的经历，很适合用来研究一个问题：
+当整个行业都在想办法降低产品的使用门槛，让更多普通人使用 AI 时，为什么一家创业公司反而从那些对产品最挑剔、最难服务的专业用户身上，找到了自己的机会？
+01 一个喜欢唱歌、做过游戏增长的人，为什么去做音乐软件
+创始人郭靖大学时是乐队主唱，创业之前主要做互联网产品和用户增长，参与过《水果忍者》、《神庙逃亡》、《愤怒的小鸟》等休闲游戏相关的增长工作。
+
+右：郭靖
+2019年前后，郭靖和团队开始探索用 AI 降低音乐创作的门槛。
+那时候还没有今天的生成式 AI 热潮，他们早期做过一款面向普通用户的产品，叫 ACE 虚拟歌姬，让用户能够通过 AI 歌手创作歌曲。
+在经营这个产品的过程中，团队注意到，…]]></summary>
+        <author>
+            <name>张艾拉</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Vibe coding 大败局，估值 1 亿美金一年关门，八成用户没赚到钱]]></title>
+        <id>https://www.woshipm.com/?p=6510189</id>
+        <link href="https://www.woshipm.com/chuangye/6510189.html"/>
+        <updated>2026-12-14T09:28:13.000Z</updated>
+        <summary type="html"><![CDATA[YC 孵化的 Mocha 8 月关停，估值 1 亿美金的 Anything 12 月停服，印度明星平台 Rocket.new 也挂出了倒计时。9 到 11 月，10 个主流 vibe coding 平台里 8 个流量下滑，退潮比预想更快。
+
+今年 8 月 1 日，YC 孵化的 vibe coding 平台 Mocha 宣布关停。临走前，团队给老用户指了一条出路，推荐大家把项目迁移到同行 Anything 上去。那时候 Anything 风头正盛，去年刚以 1 亿美金估值融了 1100 万美金，还花 200 万美金买下了 Anything.com 这个顶级域名。
+结果才过了四个月，12 月初，Anything 自己也给用户发了停服邮件，关掉 AI 应用生成器，连带今年 8 月刚推出的 AI agent 平台 Skydive 也一并收摊。这一次，接棒的推荐迁入方变成了 Replit。几乎就在同一周，累计融了 2500 多万美金的印度明星平台 Rocket.new 也挂出了关站倒计时，12 月 31 日正式停服。
+短短几个月，三家融过钱的平台接力关门，这已经不是个别团队的意外了。
+翻开整个浏览器端 vibe coding 市场的流量数据，退潮的信号其实早就藏不住了。Begin Capital 的风险合伙人 Paul Klay 最近把主流平台的数据拉出来做了一次盘点，他用的词非常直接：falling off a cliff，断崖式下跌。从今年 9 月到 11 月，被统计的 10 个主流平台里，有 8 个网站访问量都在往下掉。过去一年靠“人人都能用自然语言做软件赚钱”捧出来的这波消费级热潮，正在快速降温。
+流量掉头，招人放缓，连环关停背后发生了什么
+
+先看一组流量数据。今年 9 月到 11 月之间，Rocket.new 的访问量跌了 68%，Rork 跌了 39%，Bolt 跌了 3…]]></summary>
+        <author>
+            <name>深思圈</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[你知道用户的“愿望”是什么吗？]]></title>
+        <id>https://www.woshipm.com/?p=6510018</id>
+        <link href="https://www.woshipm.com/share/6510018.html"/>
+        <updated>2026-12-14T09:00:43.000Z</updated>
+        <summary type="html"><![CDATA[派恩在《转型经济》里提出，用户真正想买的是「自我转型」：按本质与规模两个维度，可以分出蜕变、培育、抱负、精进四类愿望。品牌要做的不是满足需求，而是像神灯一样，帮用户走完那一步。
+
+想要服务好用户，先要看清他们想要去往何方。
+——B. Joseph Pine II《转型经济》
+
+在今天和明天，每个品牌都会有一个新机遇，或者说创造一种新价值：帮助用户“自我转型”。
+但正如派恩在《转型经济》中所谈到的：尽管我们每个人心中都怀有希望、目标和抱负，但独自实现重大改变却难如登天。企业应当认识到转型经济所带来的机遇——与用户携手，改善他们生活中的某个根本方面，帮助他们成为“全新的自己”。
+
+要提供转型服务，就要理解人们向你购买产品或服务背后的原因，并整合所需资源，让他们实现想要的改变，甚至蜕变。
+一、“自我转型”的两个维度
+为此，我们必须首先明白，“自我转型”的两个维度：本质与规模。
+维度1：本质转型（Quality of change）
+所有“转型”，本质都是身份认知的改变，也就是如何看待自我。这里又包括本质型蜕变和程度上改变。
+本质型蜕变（changes in kind），会从根本上重塑你的身份认同，比如你的性格、价值观和人生目标。它们关乎你以何种方式存在于世。
+程度上改变（changes in degree），影响的是身份认同中非核心、较为外围的方面，包括态度、行为、行动方式、资质、能力、技能，以及其他与我们在世间行事方式有关的方面。
+维度2：规模转型（Scale of change）
+改变的本质可大可小。大规模的蜕变对我们的影响深远，旨在改变人生的发展轨迹；但人们也渴望实现较小规模的转变：例如，通过循序渐进的改变来改善健康与幸福感、增强财务稳定性，或提升教育水平。这些改变或许不会改写人生走向，却依然意义重大。
+
+二、四类转型
+两个维度交叉，由此形成四类转型，而我们品牌应该像“神灯…]]></summary>
+        <author>
+            <name>品牌猿</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[从“用了AI”到“AI原生”：蚂蚁数科如何用Harness和Loop重塑企业级研发体系？]]></title>
+        <id>https://www.woshipm.com/?p=6510093</id>
+        <link href="https://www.woshipm.com/ai/6510093.html"/>
+        <updated>2026-12-14T08:37:17.000Z</updated>
+        <summary type="html"><![CDATA[单点写代码提速一倍，整体交付周期却只缩短三天——这是多数企业AI转型的真实困境。蚂蚁数科用一年实践给出解法：以Harness约束Agent行为，用SIGN模型量化成熟度，靠FDE岗位重塑人机分工，最终让老中台一个月从L2跃至L3，交付周期从18天压到7.8天。
+
+在由 AI星球、人人都是产品经理与起点课堂联合主办的 2026 AI产品大会现场，蚂蚁数科研发效能负责人黄居华以《从「用了 AI」到「AI 原生」》为题，结合近一两年的内部落地实践，系统分享了企业级 AGI 研发转型的真实路径。
+以下内容基于嘉宾分享整理，供大家参考：
+为什么单点写代码提速，却换不来企业研发的质变
+AI 时代，各个岗位和工种的工作方式都在变化，今天我想结合内部实践，聊聊企业级 AGI 转型这件事。
+先问一个问题：假如你每天下班前，把一个需求提给了你的 Agent；第二天一大早来上班，你的 Agent 告诉你代码已经写完了，PR 也拉好了，测试也跑通了，你会直接放行合并到主干吗？
+没有一位同学举手，大家都很严谨。
+为什么不敢直接放行？
+背后其实必须先回答三个问题：
+1这个 Agent 是谁？我信不信任它？
+2它写的这段代码，质量标准符不符合我们团队和公司的要求？
+3它背后的全套工程链路能不能承接这段代码，让它安全地上线、稳定地运行？
+这个问题恰好引出我今天要聊的主题：企业级 AGI 转型里，如何从简单地从“用了 AI”走向“AI 原生”。
+
+先看企业级 AGI 转型面临的两道现实挑战：
+第一道挑战是大型 ToB 产品的组合复杂度。线上生产级产品本身就非常复杂，往往由很多子产品组合而成；一旦进入商业化，又会按不同行业、不同客户的需求衍生出非常多分支版本。这些子产品、分支版本背后又对应不同的产研团队。
+第二道挑战，是这两年几乎所有做 AI 研发转型的团队都会撞上的现状：单点提效并没有带来全局质变。比如以前…]]></summary>
+        <author>
+            <name>Aine</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[千问办公上线「应用」与开放平台：当软件边界消融，阿里想建一个企业级 Agent OS]]></title>
+        <id>https://www.woshipm.com/?p=6510186</id>
+        <link href="https://www.woshipm.com/ai/6510186.html"/>
+        <updated>2026-12-14T08:14:13.000Z</updated>
+        <summary type="html"><![CDATA[千问办公上线「应用」功能，首批接入 20 余款第三方 SaaS，同一天开放平台放出 Skill、Connector、专家套件与 Agent SDK。阿里想解决的是通用 Agent 卡在业务上下文之外的问题。
+
+12 月 14 日，千问办公在客户端上线了「应用」功能，首批接入 20 余款第三方 SaaS 软件，覆盖电商、设计、法律、金融和销售等领域。同一天，千问办公生态开放平台（open.qwenwork.cn）正式上线，面向企业、生态伙伴和个人开发者，开放 Skill、Connector、专家套件、应用及 Agent SDK 五类能力。
+这组动作直接呼应了阿里巴巴 CEO 吴泳铭近日在内部信中的判断。他在信中提到，随着大模型在 Coding 和 Agent 能力上的突破，传统独立软件形态正迎来根本性变革，“软件之间的边界加速消融，企业级工作流正被多智能体协同全面重构。”
+大模型普及两年后，模型参数和对话流畅度已不再是企业落地的唯一瓶颈。行业面对的是一个更具体的问题：如何把 AI 从独立的对话框里拉出来，放进企业正在运转的业务系统中。千问办公这次推出的“应用”与开放平台，是阿里系在企业级 Agent 形态上给出的一次阶段性解法。
+
+01 通用 Agent 停在业务之外，卡在 “ 上下文 ”
+过去十几年，企业软件的主流逻辑是按职能切分——销售用 CRM，财务用财税系统，法务用案件管理软件，电商运营则要同时面对选品、设计和投放后台。这种分工提升了单一岗位的标准化效率，也让企业常年积累的数据、审批规则和业务经验，沉淀在了一个个彼此独立的系统里。
+当通用大模型和 Agent 出现后，这套原本运转良好的软件格局，反而成了落地的阻力。
+
+在多数企业的日常办公中，使用 AI 往往伴随着明显的割裂。一名员工在专业软件里打开一条客户记录、一份合同或一张报表，想让 AI 帮忙分析或起草材料时，通…]]></summary>
+        <author>
+            <name>Z Finance</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[刚刚，TRAE悄悄上线Agent Team，多Agent进入2.0时代！]]></title>
+        <id>https://www.woshipm.com/?p=6510166</id>
+        <link href="https://www.woshipm.com/ai/6510166.html"/>
+        <updated>2026-12-14T08:12:15.000Z</updated>
+        <summary type="html"><![CDATA[TRAE 悄悄上线 Agent Team，把产品、设计、研发、测试拆成可配置的智能体团队，再把执行步骤串成可复用的 Agent Flow。作者用它跑了四个案例，体感是分工越清楚，返工越少。
+
+我发现最近 ADE（Agentic Development Environment，智能体开发环境）非常火，身边挺多朋友都在聊。
+简单理解，就是把 Claude Code、Codex、Antigravity 这些本地 Agent 工具丢进同一个工作台，并行让一群不同的 Agent 干活。
+一直关注 AI 的朋友大概知道，这跟去年年底，到今年上半年火过一阵的多 Agent、Agent 军团很像。
+但我觉得之前主要是在炒概念。当时单 Agent 能力都还没完全释放，工具调用动不动卡壳，任务一长就跑偏，那时候搞多 Agent，就像还没学会走就想跑。
+去年 3 月，UC 伯克利 Ion Stoica 和 Matei Zaharia 团队发过一篇论文（Why Do Multi-Agent LLM Systems Fail），深挖了 MetaGPT、ChatDev、AG2 等 7 个开源多 Agent 框架的 1642 条运行记录。
+结果失败率高达 41% 到 86.7%。。
+论文点破：很多时候真不是模型笨，是任务拆解、角色对齐和结果验收没弄好，拆完反倒不如单 Agent 靠谱。
+到了今年底，底层模型能力又是一个巨大的跃升，行业这一年又花了大力气在 Harness 工程上（就是给 Agent 搭脚手架，上下文管理、状态、工具边界和自检闭环），单 Agent 已经能搞定非常复杂的任务。
+所以我认为，从现在往后一段时间，是真正的多 Agent 的舞台。因为时机到了，这也是我觉得最近 ADE 工具火起来的最大原因之一。
+
+顺着这个趋势我调研了一下，发现老朋友字节 TRAE 跟进得特别快：刚刚上线了全新的…]]></summary>
+        <author>
+            <name>袋鼠帝</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[八年总结：产品思想“谈恋爱”最终章]]></title>
+        <id>https://www.woshipm.com/?p=6437206</id>
+        <link href="https://www.woshipm.com/share/6437206.html"/>
+        <updated>2026-12-14T07:17:54.000Z</updated>
+        <summary type="html"><![CDATA[八年前用产品思维谈恋爱，八年后升级为系统架构。本文从需求纠偏、市场分析到商业打法，再到硬件、软件、智能三层产品架构，教你把自己打造成值得被选择的人。恋爱可以追随内心，但关系需要经营，先做好自己这个产品。
+
+八年前，我写过《如何用产品思想谈恋爱》，讲需求、留存、用户和一见钟情；八年后，再看婚恋，光有产品感不够，还要有行业判断、商业分析和系统架构。核心不是“操控关系”，而是把自己经营成一个值得被选择、也有能力选择的人。
+一、先纠偏：用户说的，未必是真需求
+女孩抱怨：“你说会画画，没给我画过；说会写诗，没写过情书；说会跳舞，不敢跳；说会弹吉他，三只小熊都难。”她真正要的未必是画和诗，而是关注、改变和存在感。做产品也一样，用户表达的需求未必是真需求。等用户主动提意见，多半已是灾难；要主动发现需求、改善体验。
+一见钟情靠颜值、UI、UX和第一眼吸引；日久生情靠刚性需求、稳定价值和长期依赖。搭讪如地推，要主动；朋友介绍如互推，要推广自己；推送爱意要把握频率，太冷会凉，太热会烦；表白如促会员，感情到了不用表白，没到表白只是感动自己；相处则像持续付费：少一点苛求，多一点理解，但对方毫无要求，也可能意味着你毫无重要。
+但获取用户不是终点，留存和转化更难。女生说“希望我不在时你多吸烟多喝酒多打游戏”，其实是舍不得离开。任性的用户往往是真爱，但产品必须持续体现价值，关系才能不分手、最终“娶回家”。
+二、婚恋是不是市场？
+先说行业格局。八年前那篇《产品思想“谈恋爱”》阅读量接近一万，上个月写的同系列只有500+，个人文章垫底。本来想露脸，结果……倒不是婚恋市场真不行了，而是话题难写、调子难起。结婚率、生育率这类宏大叙事跟个人关系不大，这里只谈个人心得。
+
+催婚形势却很严峻。朋友甲：爸打算从老家搬到上海一起住，24小时面对面催婚，快疯了。朋友乙：妈坚持30岁前嫁出去，今年再找不到就家里乱点鸳鸯。朋友…]]></summary>
+        <author>
+            <name>率剑士</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Chromium Portable v159.0.8154.59]]></title>
+        <id>2169+1797225212</id>
+        <link href="https://www.portablefreeware.com/?id=2169&amp;ts=1797225212"/>
+        <updated>2026-12-14T05:13:32.000Z</updated>
+        <summary type="html"><![CDATA[[url=https://www]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TailRemote – 仅 500KB 的开源远程桌面工具，基于 Tailscale 网络，最高 120 帧]]></title>
+        <id>https://www.appinn.com/tailremote/</id>
+        <link href="https://www.appinn.com/tailremote/"/>
+        <updated>2026-12-14T04:18:40.000Z</updated>
+        <summary type="html"><![CDATA[TailRemote 是一款基于 Tailscale 网络的免费、开源远程桌面工具，支持 Windows、macOS 和 Linux，安装包仅有 500KB 左右，支持最高 120 FPS 的硬件编码视频串流，可相互控制。并且还支持用浏览器远程控制电脑。@Appinn 对于使用 Tailscale]]></summary>
+        <author>
+            <name>青小蛙</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[年末特惠，正版软件大促 6 折起！Fences 7、Start11 v3、Unfold 等多款软件]]></title>
+        <id>https://www.appinn.com/lizhi-2612122/</id>
+        <link href="https://www.appinn.com/lizhi-2612122/"/>
+        <updated>2026-12-14T03:10:04.000Z</updated>
+        <summary type="html"><![CDATA[数码荔枝双 12 年终特惠现已开启，本次活动精选了数十款软件，涵盖桌面整理、系统美化、文件预览和搜索等实用功能。 其中，Fences 和 Start11 刚刚迎来大版本更新，现在入手新版还能享受折扣优惠。 Mac 用户也可以看看 Unfold 和 Scherlokk 等热门软件。 即日起至 12 月]]></summary>
+        <author>
+            <name>青小蛙</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[新服务器入门指南[1]：两条命令，让 Ubuntu / Debian 自动更新，从此告别每日登录服务器]]></title>
+        <id>https://www.appinn.com/ubuntu-debian-automatic-security-updates/</id>
+        <link href="https://www.appinn.com/ubuntu-debian-automatic-security-updates/"/>
+        <updated>2026-12-14T02:58:40.000Z</updated>
+        <summary type="html"><![CDATA[青小蛙真的是今天才知道，原来 Ubuntu、Debian 早就有了官方的自动更新工具。 那我每天登录服务器，然后 apt update / apt upgrade 都是为了个啥啊 😭 实在不好意思，我真的是今天才知道这两条命令的。 两条命令，开启自动更新 先看当前 APT 配置有没有启用自动安装更新]]></summary>
+        <author>
+            <name>青小蛙</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[发现频道：9款大家发现的好评软件[2026年第50期]]]></title>
+        <id>https://www.appinn.com/faxian-top10-2650/</id>
+        <link href="https://www.appinn.com/faxian-top10-2650/"/>
+        <updated>2026-12-14T01:00:37.000Z</updated>
+        <summary type="html"><![CDATA[最近10日，来自小众软件论坛的发现频道的热门排行榜，由系统自动生成，直接列出来： 1️⃣ 月兔音乐（Lekis Music） Rust 内核驱动的开源无损音乐播放器：10 万首歌 0.3 秒冷启动，免搭服务端直连 NAS（SMB/WebDAV/NFS/SFTP），自带 WASAPI 独占、免 Key]]></summary>
+        <author>
+            <name>青小蛙</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] FCEUX v2.8.11]]></title>
+        <id>1024+1797208341</id>
+        <link href="https://www.portablefreeware.com/?id=1024&amp;ts=1797208341"/>
+        <updated>2026-12-14T00:32:21.000Z</updated>
+        <summary type="html"><![CDATA[FCEUX is a games emulator for the Nintendo Entertainment System (NES), Famicom, Famicom Disk System (FDS), and Dendy]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Startup Monitor 64 v4.185]]></title>
+        <id>3136+1797183460</id>
+        <link href="https://www.portablefreeware.com/?id=3136&amp;ts=1797183460"/>
+        <updated>2026-12-13T17:37:40.000Z</updated>
+        <summary type="html"><![CDATA[Startup Monitor 64 monitors system startup locations, scheduled tasks, and registry entries for changes or new items]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[免费离线的跨平台 88 键虚拟钢琴 Type Piano v0.1.11 中文版]]></title>
+        <id>https://www.dayanzai.me/?p=79200</id>
+        <link href="https://www.dayanzai.me/type-piano.html"/>
+        <updated>2026-12-13T16:47:47.000Z</updated>
+        <summary type="html"><![CDATA[很多音乐爱好者、编曲初学者，想要在电脑上随手弹钢琴，却不想打开笨重的 DAW 数字音频工作站，也不愿使用体验受 […]]]></summary>
+        <author>
+            <name>大眼仔~旭</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Snow Shot v1.8.6｜免费开源截图神器，贴图 OCR 录屏全免费]]></title>
+        <id>https://www.dayanzai.me/?p=78636</id>
+        <link href="https://www.dayanzai.me/snow-shot.html"/>
+        <updated>2026-12-13T16:30:35.000Z</updated>
+        <summary type="html"><![CDATA[在日常办公、技术沟通、内容整理场景中，截图工具早已成为电脑必备软件。市面上不少截图软件存在高级功能付费、闭源、 […]]]></summary>
+        <author>
+            <name>大眼仔~旭</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Allround Automations PL/SQL Developer 17.0.4.2264 + x64 中文多语免费版]]></title>
+        <id>http://www.dayanzai.me/?p=40808</id>
+        <link href="https://www.dayanzai.me/plsql-developer.html"/>
+        <updated>2026-12-13T16:29:42.000Z</updated>
+        <summary type="html"><![CDATA[PL/SQL Developer 17 中文版是一个集成开发环境，专门用于开发 Oracle 数据库的存储程序 […]]]></summary>
+        <author>
+            <name>大眼仔~旭</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Rust 开发免费跨平台鼓机采样器 Type Pad v0.1.4 中文版下载]]></title>
+        <id>https://www.dayanzai.me/?p=79207</id>
+        <link href="https://www.dayanzai.me/type-pad.html"/>
+        <updated>2026-12-13T16:28:55.000Z</updated>
+        <summary type="html"><![CDATA[做节拍、写鼓组动机不一定需要昂贵的 MIDI 打击垫，也不必每次都启动体积庞大的 DAW。来自 Hannes  […]]]></summary>
+        <author>
+            <name>大眼仔~旭</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[无需剪辑也能出大片！开源录屏工具 Recordly v2.0.0 中文版]]></title>
+        <id>https://www.dayanzai.me/?p=77677</id>
+        <link href="https://www.dayanzai.me/recordly.html"/>
+        <updated>2026-12-13T16:22:22.000Z</updated>
+        <summary type="html"><![CDATA[在产品演示、教程制作、功能讲解等场景中，普通录屏工具往往只能完成基础录制，想要做出带流畅动画、精美光标、智能缩 […]]]></summary>
+        <author>
+            <name>大眼仔~旭</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[剪映 Windows 版 CapCut 剪映专业版 12.0.5 官方中文免费版]]></title>
+        <id>http://www.dayanzai.me/?p=7279</id>
+        <link href="https://www.dayanzai.me/jianying-pro.html"/>
+        <updated>2026-12-13T16:21:47.000Z</updated>
+        <summary type="html"><![CDATA[剪映 Windows 版 剪映专业版由大眼仔旭发布。2月1日，抖音旗下视频创作工具正式推出剪映 Windows […]]]></summary>
+        <author>
+            <name>大眼仔~旭</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[免费 UI/UX 原型设计工具 Icons8 Lunacy 16.0.0 x64 官方版下载]]></title>
+        <id>http://www.dayanzai.me/?p=6282</id>
+        <link href="https://www.dayanzai.me/lunacy.html"/>
+        <updated>2026-12-13T16:18:08.000Z</updated>
+        <summary type="html"><![CDATA[免费 UI/UX 原型设计工具 Lunacy 中文版由大眼仔旭发布。Lunacy 中文版是一款由人工智能驱动的 […]]]></summary>
+        <author>
+            <name>大眼仔~旭</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[高德地图 17.03.0.2008 去广告精简版 + 17.06.0.2020 内置模块优化版]]></title>
+        <id>http://www.qiuquan.org/?p=13160</id>
+        <link href="https://www.qiuquan.org/androidsoft/gaode.html"/>
+        <updated>2026-12-13T16:09:41.000Z</updated>
+        <summary type="html"><![CDATA[高德地图是一款高效实用的导航软件，它能为用户提供实时交通信息，城市公交查询，智能路线规划等服务。根据用户的需求，它还可以提供骑行，步行的路线规划，使用户迅速找到最佳路线。此外，它还具备了测速，红绿灯提醒和实时语音播报等功能。]]></summary>
+        <author>
+            <name>QiuQuan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[安卓应用——乐播投屏 6.0.50 解锁会员版]]></title>
+        <id>https://www.qiuquan.org/?p=18257</id>
+        <link href="https://www.qiuquan.org/androidsoft/lebotouping.html"/>
+        <updated>2026-12-13T16:08:40.000Z</updated>
+        <summary type="html"><![CDATA[乐播投屏是一款移动应用程序，通常在手机上使用。如果您想在电脑上使用乐播投屏，可以尝试使用应用宝电脑版， 它能在电脑上运行Android13系统，并允许您下载和使用乐播投屏应用程序，通过以下步骤即可在应用宝电脑版下载并使用乐播投屏]]></summary>
+        <author>
+            <name>QiuQuan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[百分浏览器 Cent Browser 5.3.1184.76 Stable]]></title>
+        <id>http://bak.qiuquan.cc/?p=4153</id>
+        <link href="https://www.qiuquan.org/browser/centbrowser.html"/>
+        <updated>2026-12-13T16:06:37.000Z</updated>
+        <summary type="html"><![CDATA[Cent Browser，又称百分浏览器，是一款由百分工作室（Cent Studio）采用谷歌的开源Chromium开发者引擎系统精心重编译而成，并附加诸多实用功能的增强版网页浏览器。它具备谷歌自主知识产权Blink极速浏览器内核，持续致力于简单且有效率的用户交互界面。]]></summary>
+        <author>
+            <name>QiuQuan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[双 12 大促 6 折起！Fences 7 / Start11 / Unfold / Groupy 等…]]></title>
+        <id>https://www.iplaysoft.com/?post_type=news&amp;p=6671</id>
+        <link href="https://www.iplaysoft.com/news/6671"/>
+        <updated>2026-12-13T14:27:40.000Z</updated>
+        <summary type="html"><![CDATA[一年一度正版软件应用双 12 年终打折大促特惠现已开启！本次活动荔枝精选了数十款软件，涵盖桌面整理、系统美化、文件预览和搜索等实用功能。
+
+其中，Fences 7 和 Start11 刚刚迎来大版本更新，现在入手新版还能享受折扣优惠。Mac 用户也可以看看 Unfold 和 Scherlokk 等热门软件。还有 Mountain Duck 挂载网…… 
+「 前往查看原文.... 」
+
+异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]></summary>
+        <author>
+            <name>X-Force</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[微软联合谷歌，为 Edge 和 Chrome 开放 PWA 跨站安装：第三方应用商店成为可能]]></title>
+        <id>https://www.appinn.com/pwa-cross-site-install/</id>
+        <link href="https://www.appinn.com/pwa-cross-site-install/"/>
+        <updated>2026-12-13T13:19:24.000Z</updated>
+        <summary type="html"><![CDATA[2026 年 12 月 10 日，微软发文介绍了与谷歌合作开发的 Web Install API。从桌面版 Chrome 158、Edge 158 开始，第三方网站也可以直接发起 PWA 应用的安装。 简单来说，以后任何网站都可以成为一个 PWA 应用商店。 什么是 PWA？ PWA（Progres]]></summary>
+        <author>
+            <name>青小蛙</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩]]></title>
         <id>https://www.appinn.com/pal98-hd/</id>
@@ -14,6 +610,16 @@
         <summary type="html"><![CDATA[一位独立开发者基于开源游戏引擎 SDLPal，推出了《仙剑奇侠传 98 柔情版》的第三方高清重制版，对游戏地图、人物、过场动画、仙术特效进行了大规模高清化改造，并提供了完整的游戏资源，支持 iOS、Android、macOS 和原生鸿蒙系统。 感谢 暮光红叶 同学的推荐。 还是当年的仙剑 这个名为]]></summary>
         <author>
             <name>青小蛙</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[NEW] Orbit Launcher v1.4.3]]></title>
+        <id>3155+1797150962</id>
+        <link href="https://www.portablefreeware.com/?id=3155&amp;ts=1797150962"/>
+        <updated>2026-12-13T08:36:02.000Z</updated>
+        <summary type="html"><![CDATA[Orbit Launcher is a small tray launcher for your flash drive]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
         </author>
     </entry>
     <entry>
@@ -34,6 +640,16 @@
         <summary type="html"><![CDATA[青小蛙在今天 Strata 0.2.30 更新后，准备试试 Qwen4-35B-A3B 的新量化模型时，突然发现下载地址居然变成了 cdn-lfs-cn-1.modelscope.cn，并且多线程下载，速度直接跑满带宽，起飞啦。@Appinn 好家伙，Strata 已经支持魔搭社区（ModelSco]]></summary>
         <author>
             <name>青小蛙</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Q-Dir v12.88]]></title>
+        <id>1431+1797140739</id>
+        <link href="https://www.portablefreeware.com/?id=1431&amp;ts=1797140739"/>
+        <updated>2026-12-13T05:45:39.000Z</updated>
+        <summary type="html"><![CDATA[Q-Dir is a quad-pane file explorer that supports favorites, file/color filtering, export to XLS/CSV/TXT/HTML, screen magnifier, quick preview etc]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
         </author>
     </entry>
     <entry>
@@ -191,6 +807,46 @@ Win11 安卓子系统 (WSA) 安装包教程 - 电脑运行 Android 手机应用 
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[[UPDATE] Tixati v3.45-1]]></title>
+        <id>2571+1797089698</id>
+        <link href="https://www.portablefreeware.com/?id=2571&amp;ts=1797089698"/>
+        <updated>2026-12-12T15:34:58.000Z</updated>
+        <summary type="html"><![CDATA[Tixati is an easy-to-use file sharing program utilizing the distributed, peer-to-peer BitTorrent protocol]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] MobaXterm Home Edition v26.7]]></title>
+        <id>1952+1797089642</id>
+        <link href="https://www.portablefreeware.com/?id=1952&amp;ts=1797089642"/>
+        <updated>2026-12-12T15:34:02.000Z</updated>
+        <summary type="html"><![CDATA[MobaXterm provides a basic set of Unix commands (GNU/Cygwin) in a single file]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] LocalSend v1.19.1]]></title>
+        <id>3099+1797089499</id>
+        <link href="https://www.portablefreeware.com/?id=3099&amp;ts=1797089499"/>
+        <updated>2026-12-12T15:31:39.000Z</updated>
+        <summary type="html"><![CDATA[LocalSend is an open-source program that lets you easily share files with other devices safely and quickly within the local network without involving any external servers]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] CudaText 1.242.0.0]]></title>
+        <id>2890+1797089041</id>
+        <link href="https://www.portablefreeware.com/?id=2890&amp;ts=1797089041"/>
+        <updated>2026-12-12T15:24:01.000Z</updated>
+        <summary type="html"><![CDATA[CudaText is a code editor with a clean, tabbed interface and side-panels]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Portable Markdown：一种新的开放文档格式，让 Markdown 拥有 PDF 的排版能力、Word 的编辑能力]]></title>
         <id>https://www.appinn.com/portable-markdown/</id>
         <link href="https://www.appinn.com/portable-markdown/"/>
@@ -208,6 +864,16 @@ Win11 安卓子系统 (WSA) 安装包教程 - 电脑运行 Android 手机应用 
         <summary type="html"><![CDATA[搜狗五笔输入法，是当前新一代的五笔输入法，并且承诺永久免费。搜狗五笔输入法与传统输入法不同的是，不仅支持随身词库——超前的网络同步功能，并且兼容目前强大的搜狗拼音输入法的所有皮肤，值得一提的是，五笔+拼音、纯五笔、纯拼音多种模式的可选，使得输入适合更多人群。]]></summary>
         <author>
             <name>QiuQuan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Mozilla Firefox, Portable Edition v162.0]]></title>
+        <id>132+1797076737</id>
+        <link href="https://www.portablefreeware.com/?id=132&amp;ts=1797076737"/>
+        <updated>2026-12-12T11:58:57.000Z</updated>
+        <summary type="html"><![CDATA[[url=https://www]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
         </author>
     </entry>
     <entry>
@@ -709,6 +1375,16 @@ Personal Agent最早的一批用户，与它最终能够创造最大消费增量
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[[UPDATE] BitComet v2.23]]></title>
+        <id>353+1797011801</id>
+        <link href="https://www.portablefreeware.com/?id=353&amp;ts=1797011801"/>
+        <updated>2026-12-11T17:56:41.000Z</updated>
+        <summary type="html"><![CDATA[BitComet is a manager for web, FTP and BitTorrent downloads supporting simultaneous connections, file queue, selected torrent package contents, fast-resume, chatting, disk cache, speed limits, port mapping, proxy, IP filter etc]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[安卓经典 Nova 启动器 Nova Launcher Prime 9.0.7 更新发布]]></title>
         <id>https://www.dayanzai.me/?p=76869</id>
         <link href="https://www.dayanzai.me/nova-launcher.html"/>
@@ -789,6 +1465,16 @@ Personal Agent最早的一批用户，与它最终能够创造最大消费增量
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[[UPDATE] AutoHotkey v2.0.34]]></title>
+        <id>217+1797005635</id>
+        <link href="https://www.portablefreeware.com/?id=217&amp;ts=1797005635"/>
+        <updated>2026-12-11T16:13:55.000Z</updated>
+        <summary type="html"><![CDATA[AutoHotkey is a powerful automation and scripting tool with an option to export to a self-contained executable]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[安卓应用——车来了 7.7.3 去广告版 | 实时公交、到站预测、路线规划与提醒]]></title>
         <id>https://www.qiuquan.org/?p=19665</id>
         <link href="https://www.qiuquan.org/androidsoft/chelaile.html"/>
@@ -836,6 +1522,16 @@ Personal Agent最早的一批用户，与它最终能够创造最大消费增量
         <summary type="html"><![CDATA[FluxDown 是 GPU 渲染的原生下载管理器。Rust 引擎在运行时动态分段、互助抢速、断点续传——HTTP、FTP、BitTorrent、eD2K、HLS、DASH 一网打尽。免费开源，没有广告。]]></summary>
         <author>
             <name>QiuQuan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Vivaldi v8.3.4191.57]]></title>
+        <id>2869+1796998413</id>
+        <link href="https://www.portablefreeware.com/?id=2869&amp;ts=1796998413"/>
+        <updated>2026-12-11T14:13:33.000Z</updated>
+        <summary type="html"><![CDATA[Vivaldi is a customizable, tabbed web browser based on the same engine as Google Chrome]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
         </author>
     </entry>
     <entry>
@@ -1311,6 +2007,16 @@ GLM 5.4和MiniMax M4目前同步上线的聚合平台不多，想抢先体验的
         <summary type="html"><![CDATA[Emacs 是一款拥有几十年历史的经典文本编辑器。由于拥有极高的可扩展性，很多开发者甚至将它当作操作系统来使用。 Emacs 是什么？ 结尾部分补充 Emacs 的趣闻。 Emacs 是一款诞生于 1976 年的文本编辑器，至今已有 50 年历史，是目前仍在活跃开发的最古老的软件之一。现在最常见的版]]></summary>
         <author>
             <name>青小蛙</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] MeinPlatz v8.81]]></title>
+        <id>2239+1796961685</id>
+        <link href="https://www.portablefreeware.com/?id=2239&amp;ts=1796961685"/>
+        <updated>2026-12-11T04:01:25.000Z</updated>
+        <summary type="html"><![CDATA[MeinPlatz scans the hard disk for lost disk space]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
         </author>
     </entry>
     <entry>
@@ -1918,6 +2624,16 @@ VedaSky将西方星座、印度吠陀占星和塔罗等不同文化背景下的�
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[[UPDATE] Advanced Renamer v4.30]]></title>
+        <id>1848+1796875505</id>
+        <link href="https://www.portablefreeware.com/?id=1848&amp;ts=1796875505"/>
+        <updated>2026-12-10T04:05:05.000Z</updated>
+        <summary type="html"><![CDATA[Advanced Renamer can rename multiple files or folders with realtime preview]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[完全匿名的 Linux 发行版 Tails 7.19 ISO 镜像发布下载]]></title>
         <id>http://www.dayanzai.me/?p=73090</id>
         <link href="https://www.dayanzai.me/tails-os.html"/>
@@ -2015,6 +2731,16 @@ QQ 音乐 VIP 会员优惠
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[[UPDATE] PolyHostInterface v3.5.13]]></title>
+        <id>3149+1796830537</id>
+        <link href="https://www.portablefreeware.com/?id=3149&amp;ts=1796830537"/>
+        <updated>2026-12-09T15:35:37.000Z</updated>
+        <summary type="html"><![CDATA[PolyHostInterface is available as a standalone and VST plugin toolset for musicians, synthesizer programmers and other audio users]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[密码学安全警告发布前 11 天，Google 就已紧急更换 Chrome 的签名算法]]></title>
         <id>https://www.appinn.com/chrome-post-quantum-signature-update/</id>
         <link href="https://www.appinn.com/chrome-post-quantum-signature-update/"/>
@@ -2022,6 +2748,36 @@ QQ 音乐 VIP 会员优惠
         <summary type="html"><![CDATA[2026 年 12 月 2 日，OpenAI、Anthropic、Google、微软、苹果等八家科技公司联合发表声明，呼吁加速向后量子密码学迁移。 而最近，开发者们发现了一件有意思的事情： 早在这份安全警告公开发布的 11 天前，Google 就已经紧急修改了 Chrome 的一项重要签名机制，引入]]></summary>
         <author>
             <name>青小蛙</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] ExifToolGUI v6.3.13]]></title>
+        <id>1450+1796814515</id>
+        <link href="https://www.portablefreeware.com/?id=1450&amp;ts=1796814515"/>
+        <updated>2026-12-09T11:08:35.000Z</updated>
+        <summary type="html"><![CDATA[ExifToolGUI is a tool for viewing/editing metadata inside a [url=https://exiftool]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] RIOT (Radical Image Optimization Tool) v2026.12]]></title>
+        <id>1821+1796813739</id>
+        <link href="https://www.portablefreeware.com/?id=1821&amp;ts=1796813739"/>
+        <updated>2026-12-09T10:55:39.000Z</updated>
+        <summary type="html"><![CDATA[RIOT ([b]R[/b]adical [b]I[/b]mage [b]O[/b]ptimization [b]T[/b]ool) presents a before-and-after image compression view that allows you to reduce file size of an image into JPG, PNG, or GIF format]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] QuickImageComment v5.04]]></title>
+        <id>2818+1796813094</id>
+        <link href="https://www.portablefreeware.com/?id=2818&amp;ts=1796813094"/>
+        <updated>2026-12-09T10:44:54.000Z</updated>
+        <summary type="html"><![CDATA[QuickImageComment is a tool with a variety of tools around viewing, editing and removing digital image metadata files]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
         </author>
     </entry>
     <entry>
@@ -2596,6 +3352,16 @@ WorkBuddy 截图提问，将会是我后面高频使用的操作。
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[[UPDATE] Blank And Secure v8.58]]></title>
+        <id>1691+1796798892</id>
+        <link href="https://www.portablefreeware.com/?id=1691&amp;ts=1796798892"/>
+        <updated>2026-12-09T06:48:12.000Z</updated>
+        <summary type="html"><![CDATA[Blank And Secure is a basic tool for permanently deleting files from your hard drive by overwriting them]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566]]></title>
         <id>https://www.appinn.com/windows-11-update-kb5135566/</id>
         <link href="https://www.appinn.com/windows-11-update-kb5135566/"/>
@@ -2763,6 +3529,16 @@ WorkBuddy 截图提问，将会是我后面高频使用的操作。
         <summary type="html"><![CDATA[360驱动大师是一款专业解决驱动安装更新软件，百万级的驱动库支持，驱动安装一键化，无需手动操作，首创的驱动体检技术，让你更直观了解您电脑的状态，强大的云安全中心让保证您所下载的驱动不带病毒，快一点，再快一点，体验一键化安装和升级的乐趣，驱动大师陪你一路行。]]></summary>
         <author>
             <name>QiuQuan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Tor Browser v16.0.4]]></title>
+        <id>2392+1796743535</id>
+        <link href="https://www.portablefreeware.com/?id=2392&amp;ts=1796743535"/>
+        <updated>2026-12-08T15:25:35.000Z</updated>
+        <summary type="html"><![CDATA[Tor Browser enables secure, anonymous web access to help bypass various forms of censorship, region-blocking, and tracking]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
         </author>
     </entry>
     <entry>
@@ -3240,6 +4016,26 @@ GetResponse 分析了 44 亿封邮件，全球平均打开率 39.64%。地区差
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[[UPDATE] DesktopSnowOK v7.27]]></title>
+        <id>2205+1796704217</id>
+        <link href="https://www.portablefreeware.com/?id=2205&amp;ts=1796704217"/>
+        <updated>2026-12-08T04:30:17.000Z</updated>
+        <summary type="html"><![CDATA[DesktopSnowOK adds a little winter magic feeling (up to 2000 snow flakes) on your Desktop]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] TheAeroClock v9.44]]></title>
+        <id>2209+1796704196</id>
+        <link href="https://www.portablefreeware.com/?id=2209&amp;ts=1796704196"/>
+        <updated>2026-12-08T04:29:56.000Z</updated>
+        <summary type="html"><![CDATA[TheAeroClock is a simple but at the same time beautiful desktop clock with alpha transparency]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office]]></title>
         <id>https://www.appinn.com/ulet-office/</id>
         <link href="https://www.appinn.com/ulet-office/"/>
@@ -3350,6 +4146,16 @@ DeepSeek V4 Pro 正式版！国产开源 AI 战力天花板 (直逼 Fable5 / 价
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[[UPDATE] MicroSIP v3.23.9]]></title>
+        <id>2138+1796659878</id>
+        <link href="https://www.portablefreeware.com/?id=2138&amp;ts=1796659878"/>
+        <updated>2026-12-07T16:11:18.000Z</updated>
+        <summary type="html"><![CDATA[MicroSIP allows high quality VoIP calls via the open Session Initiation Protocol to other SIP-compatible phones or regular telephones]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[星愿浏览器 Twinkstar 9.3.2000.2409（ Win7 ）（119内核）+ 12.1.2000.2612 Release（Win10）（144内核）]]></title>
         <id>http://www.qiuquan.org/?p=6435</id>
         <link href="https://www.qiuquan.org/browser/twinkstar.html"/>
@@ -3367,6 +4173,16 @@ DeepSeek V4 Pro 正式版！国产开源 AI 战力天花板 (直逼 Fable5 / 价
         <summary type="html"><![CDATA[百度贴吧是以兴趣主题聚合志同道合者的互动平台，同好网友聚集在这里交流话题、展示自我、结交朋友。贴吧主题涵盖了娱乐、游戏、小说、地区、生活等各方面。]]></summary>
         <author>
             <name>QiuQuan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] RSS Guard v5.3.0]]></title>
+        <id>2639+1796659603</id>
+        <link href="https://www.portablefreeware.com/?id=2639&amp;ts=1796659603"/>
+        <updated>2026-12-07T16:06:43.000Z</updated>
+        <summary type="html"><![CDATA[RSS Guard is a customizable, skinnable feed reader with a tabbed interface]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
         </author>
     </entry>
     <entry>
@@ -3477,6 +4293,16 @@ DeepSeek V4 Pro 正式版！国产开源 AI 战力天花板 (直逼 Fable5 / 价
         <summary type="html"><![CDATA[后量子算法的普及，终于动起来了。 12 月 5 日，OpenSSH 在最近的开发版本代码提交中新增了一种更高安全等级的后量子混合数字签名算法：ML-DSA-87 + ECDSA P-384，以及对应的 SSH 证书类型。 前几天，青小蛙刚刚介绍了如何在 macOS、Windows 中为 SSH 连接]]></summary>
         <author>
             <name>青小蛙</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] WinScan2PDF v9.83]]></title>
+        <id>2051+1796615518</id>
+        <link href="https://www.portablefreeware.com/?id=2051&amp;ts=1796615518"/>
+        <updated>2026-12-07T03:51:58.000Z</updated>
+        <summary type="html"><![CDATA[WinScan2PDF is a very small program for scanning documents and saving them on your computer as a PDF by using any installed scanner]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
         </author>
     </entry>
     <entry>
@@ -3974,6 +4800,16 @@ Antigravity 新条款红线与白名单示意图
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[[UPDATE] Autoruns v14.3]]></title>
+        <id>87+1796570260</id>
+        <link href="https://www.portablefreeware.com/?id=87&amp;ts=1796570260"/>
+        <updated>2026-12-06T15:17:40.000Z</updated>
+        <summary type="html"><![CDATA[Autoruns shows programs that run during system bootup or login, as well as entries in the order Windows processes them]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[闪电右键 QuickRight - 免费补齐 Mac 右键菜单新建文件/剪切等功能]]></title>
         <id>https://www.iplaysoft.com/?post_type=xpost&amp;p=6665</id>
         <link href="https://www.iplaysoft.com/p/quickright"/>
@@ -4275,6 +5111,26 @@ MiniMax也与智元机器人达成合作，为智元提供文本到语音的全�
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[[UPDATE] Greenfish Icon Editor Pro v4.6]]></title>
+        <id>1420+1796518262</id>
+        <link href="https://www.portablefreeware.com/?id=1420&amp;ts=1796518262"/>
+        <updated>2026-12-06T00:51:02.000Z</updated>
+        <summary type="html"><![CDATA[Greenfish Icon Editor Pro is a tool for creating icons, animated or static cursors and other small images]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] HeidiSQL v12.23]]></title>
+        <id>1809+1796490736</id>
+        <link href="https://www.portablefreeware.com/?id=1809&amp;ts=1796490736"/>
+        <updated>2026-12-05T17:12:16.000Z</updated>
+        <summary type="html"><![CDATA[HeidiSQL lets you see and edit data and structures from computers running one of the database systems MariaDB, MySQL, Microsoft SQL, PostgreSQL, SQLite, Interbase and Firebird]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[文本转语音工具 Balabolka 2.15.0.925 中文绿色版]]></title>
         <id>http://www.dayanzai.me/?p=7743</id>
         <link href="https://www.dayanzai.me/balabolka.html"/>
@@ -4422,6 +5278,46 @@ MiniMax也与智元机器人达成合作，为智元提供文本到语音的全�
         <summary type="html"><![CDATA[光影边框是一款专注图片边框美化的手机修图软件，主打各类光影质感边框与基础修图功能，内置 ins 风、复古胶片、拍立得、简约纯色、证件照等多种风格的边框素材，同时搭配基础调色、光影调节、暗角漏光等实用效果。软件操作门槛低，无需专业修图基础，一键即可套用效果，满足用户日常晒图、证件照排版、照片美化等多元需求。]]></summary>
         <author>
             <name>QiuQuan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Data Crow v5.3.1]]></title>
+        <id>1865+1796484009</id>
+        <link href="https://www.portablefreeware.com/?id=1865&amp;ts=1796484009"/>
+        <updated>2026-12-05T15:20:09.000Z</updated>
+        <summary type="html"><![CDATA[Data Crow is a powerful media cataloger and organizer that allows users to manage all their audio, software, book, movie and photo collections in one customizable tool]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] PicPick v7.7.1]]></title>
+        <id>1496+1796483941</id>
+        <link href="https://www.portablefreeware.com/?id=1496&amp;ts=1796483941"/>
+        <updated>2026-12-05T15:19:01.000Z</updated>
+        <summary type="html"><![CDATA[PicPick is a versatile all-in-one tool for images on the desktop]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] PeaZip v11.5.0]]></title>
+        <id>1048+1796483863</id>
+        <link href="https://www.portablefreeware.com/?id=1048&amp;ts=1796483863"/>
+        <updated>2026-12-05T15:17:43.000Z</updated>
+        <summary type="html"><![CDATA[PeaZip is a feature-rich file archiver with broad support for 200+ file types]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] CPU-Z v3.02.1]]></title>
+        <id>437+1796483818</id>
+        <link href="https://www.portablefreeware.com/?id=437&amp;ts=1796483818"/>
+        <updated>2026-12-05T15:16:58.000Z</updated>
+        <summary type="html"><![CDATA[CPU-Z gathers and displays information on some of the main components of the machine, including CPU, motherboard, memory, GPU and operating system]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
         </author>
     </entry>
     <entry>
@@ -4622,6 +5518,16 @@ AI 增效
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[[UPDATE] Mozilla Thunderbird, Portable Edition v161.0]]></title>
+        <id>133+1796438301</id>
+        <link href="https://www.portablefreeware.com/?id=133&amp;ts=1796438301"/>
+        <updated>2026-12-05T02:38:21.000Z</updated>
+        <summary type="html"><![CDATA[[url=https://www]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[CrossDesk 开源免费远程控制软件！UU 平替 (局域网直连/4K低延迟/自托管/AI)]]></title>
         <id>https://www.iplaysoft.com/?p=6663</id>
         <link href="https://www.iplaysoft.com/crossdesk.html"/>
@@ -4639,6 +5545,16 @@ RustDesk - 免费开源远程桌面控制软件！流畅不限速/可自建服�
 异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]></summary>
         <author>
             <name>X-Force</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] calibre v9.20]]></title>
+        <id>2119+1796438152</id>
+        <link href="https://www.portablefreeware.com/?id=2119&amp;ts=1796438152"/>
+        <updated>2026-12-05T02:35:52.000Z</updated>
+        <summary type="html"><![CDATA[calibre is a feature-rich e-book library management application with a variety of useful functions including viewer, addendums, editor, online book and news search/download]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
         </author>
     </entry>
     <entry>
@@ -4933,6 +5849,16 @@ AI来了，什么样的软件还能活着？
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[[UPDATE] KCleaner v4.0.7]]></title>
+        <id>3030+1796400804</id>
+        <link href="https://www.portablefreeware.com/?id=3030&amp;ts=1796400804"/>
+        <updated>2026-12-04T16:13:24.000Z</updated>
+        <summary type="html"><![CDATA[KCleaner helps you quickly remove old junk files and temp data to clear up space on your system]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[视频下载 VCap Downloader 0.1.51.7561 中文直装版]]></title>
         <id>http://www.qiuquan.org/?p=9764</id>
         <link href="https://www.qiuquan.org/download/vcapdownloader.html"/>
@@ -4950,6 +5876,16 @@ AI来了，什么样的软件还能活着？
         <summary type="html"><![CDATA[玄刃工具箱是由“Aaronx”自主开发的一站式 Windows 系统运维管理工具，专为桌面运维、IT 技术人员及进阶用户打造，集成系统配置、安全管控、实用工具、资源导航等全场景功能，以轻量化、高集成度的设计，实现对 Windows 系统的深度管理与高效运维，覆盖从系统部署到日常维护的全流程需求。]]></summary>
         <author>
             <name>QiuQuan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Multi Commander v16.6.3245]]></title>
+        <id>2304+1796400708</id>
+        <link href="https://www.portablefreeware.com/?id=2304&amp;ts=1796400708"/>
+        <updated>2026-12-04T16:11:48.000Z</updated>
+        <summary type="html"><![CDATA[Multi Commander is a customizable, feature-rich and multi-tabbed file manager with a dual-pane layout]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
         </author>
     </entry>
     <entry>
@@ -5470,6 +6406,26 @@ Coolblue 的数据团队给谷歌的一款 AI 工具出了道题：把未来 28 
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[[UPDATE] MyPhoneExplorer v2.4]]></title>
+        <id>1776+1796361050</id>
+        <link href="https://www.portablefreeware.com/?id=1776&amp;ts=1796361050"/>
+        <updated>2026-12-04T05:10:50.000Z</updated>
+        <summary type="html"><![CDATA[MyPhoneExplorer is a program that allows you to administer Sony-Ericsson mobile phones and any Android-based phones]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] PortableApps.com AppCompactor v3.24]]></title>
+        <id>1472+1796360989</id>
+        <link href="https://www.portablefreeware.com/?id=1472&amp;ts=1796360989"/>
+        <updated>2026-12-04T05:09:49.000Z</updated>
+        <summary type="html"><![CDATA[PortableApps]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[向 PQC 迁移：一行配置，为 macOS 的 SSH 连接启用后量子加密]]></title>
         <id>https://www.appinn.com/macos-ssh-post-quantum-cryptography/</id>
         <link href="https://www.appinn.com/macos-ssh-post-quantum-cryptography/"/>
@@ -5660,6 +6616,16 @@ Coolblue 的数据团队给谷歌的一款 AI 工具出了道题：把未来 28 
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[[UPDATE] Telegram Desktop v7.5.1]]></title>
+        <id>2964+1796311011</id>
+        <link href="https://www.portablefreeware.com/?id=2964&amp;ts=1796311011"/>
+        <updated>2026-12-03T15:16:51.000Z</updated>
+        <summary type="html"><![CDATA[Telegram is an easy-to-use messaging and VoIP service]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Glance SSH 终端管理器 - iPhone 连接服务器 (支持 SFTP / S3 文件传输)]]></title>
         <id>https://www.iplaysoft.com/?post_type=xpost&amp;p=6662</id>
         <link href="https://www.iplaysoft.com/p/glance-ssh"/>
@@ -5672,6 +6638,25 @@ Glance SSH 把 SSH 终端、SFTP 文件管理和 Amazon S3 放进了同一个 Ap
 异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]></summary>
         <author>
             <name>X-Force</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Xelitan Image Viewer v2.6]]></title>
+        <id>3152+1796287177</id>
+        <link href="https://www.portablefreeware.com/?id=3152&amp;ts=1796287177"/>
+        <updated>2026-12-03T08:39:37.000Z</updated>
+        <summary type="html"><![CDATA[- reads EVERY POSSIBLE image format (if it doesn't contact us so we add it)
+- reads over 1000 image formats, including WEBP, JPEG, GIF, PNG, AVIF, TGA, PSD, PDF-
+- many filters, including Sepia, Blur, Sharpen, Noise
+- browse mode - list, thumnails
+- tabbed interface
+- batch renaming and converting
+- find similar images
+- scan and print
+- multiple languages
+- no ads]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
         </author>
     </entry>
     <entry>
@@ -5725,6 +6710,126 @@ Glance SSH 把 SSH 终端、SFTP 文件管理和 Amazon S3 放进了同一个 Ap
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[[UPDATE] Revo Uninstaller Free v2.7.5]]></title>
+        <id>1398+1796186182</id>
+        <link href="https://www.portablefreeware.com/?id=1398&amp;ts=1796186182"/>
+        <updated>2026-12-02T04:36:22.000Z</updated>
+        <summary type="html"><![CDATA[Revo Uninstaller Free helps you remove any unwanted application installed on your computer]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] qBittorrent v5.3.1]]></title>
+        <id>2406+1796144927</id>
+        <link href="https://www.portablefreeware.com/?id=2406&amp;ts=1796144927"/>
+        <updated>2026-12-01T17:08:47.000Z</updated>
+        <summary type="html"><![CDATA[qBittorrent is a configurable and feature-rich file sharing client modeled as an open alternative to µTorrent]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] zmPortable (Launcher for Zoom) v7.2,5]]></title>
+        <id>3092+1796144769</id>
+        <link href="https://www.portablefreeware.com/?id=3092&amp;ts=1796144769"/>
+        <updated>2026-12-01T17:06:09.000Z</updated>
+        <summary type="html"><![CDATA[[url=https://zoom]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] jPortable v8 Update 513]]></title>
+        <id>1996+1796144627</id>
+        <link href="https://www.portablefreeware.com/?id=1996&amp;ts=1796144627"/>
+        <updated>2026-12-01T17:03:47.000Z</updated>
+        <summary type="html"><![CDATA[jPortable (formerly Java Portable) allows you to easily add a Java runtime environment to your portable device]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Supermium Portable v150.0.7871.289 R3]]></title>
+        <id>3150+1796144550</id>
+        <link href="https://www.portablefreeware.com/?id=3150&amp;ts=1796144550"/>
+        <updated>2026-12-01T17:02:30.000Z</updated>
+        <summary type="html"><![CDATA[[url=https://supermium]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] InnoUnpacker v2.2.15]]></title>
+        <id>3132+1796144142</id>
+        <link href="https://www.portablefreeware.com/?id=3132&amp;ts=1796144142"/>
+        <updated>2026-12-01T16:55:42.000Z</updated>
+        <summary type="html"><![CDATA[InnoUnpacker is an interface for the console application [url=https://www]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] ServiWin v1.75]]></title>
+        <id>1651+1796099777</id>
+        <link href="https://www.portablefreeware.com/?id=1651&amp;ts=1796099777"/>
+        <updated>2026-12-01T04:36:17.000Z</updated>
+        <summary type="html"><![CDATA[ServiWin utility displays and provides access to controls for a list of installed drivers and services on your system]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] WinHTTrack v3.52-0]]></title>
+        <id>70+1796023732</id>
+        <link href="https://www.portablefreeware.com/?id=70&amp;ts=1796023732"/>
+        <updated>2026-11-30T07:28:52.000Z</updated>
+        <summary type="html"><![CDATA[WinHTTrack is an offline browser utility that downloads a website from the Internet to a local directory]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] CherryTree v1.7.3]]></title>
+        <id>2790+1796009205</id>
+        <link href="https://www.portablefreeware.com/?id=2790&amp;ts=1796009205"/>
+        <updated>2026-11-30T03:26:45.000Z</updated>
+        <summary type="html"><![CDATA[CherryTree is an hierarchical note-taking application]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] PrivaZer v5.0.1]]></title>
+        <id>2350+1795972215</id>
+        <link href="https://www.portablefreeware.com/?id=2350&amp;ts=1795972215"/>
+        <updated>2026-11-29T17:10:15.000Z</updated>
+        <summary type="html"><![CDATA[PrivaZer scans and cleans your computers and storage devices, including external disks, USB flash drives, iPods, SD cards or network drives]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] TreeSheets 2.24.15]]></title>
+        <id>2741+1795972147</id>
+        <link href="https://www.portablefreeware.com/?id=2741&amp;ts=1795972147"/>
+        <updated>2026-11-29T17:09:07.000Z</updated>
+        <summary type="html"><![CDATA[TreeSheets is a mashup of many different program types including spreadsheets, mind mappers, outliners, PIMs, text editors and small databases]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Text Editor Pro v38.1.1]]></title>
+        <id>2706+1795972043</id>
+        <link href="https://www.portablefreeware.com/?id=2706&amp;ts=1795972043"/>
+        <updated>2026-11-29T17:07:23.000Z</updated>
+        <summary type="html"><![CDATA[Text Editor Pro (formerly EditBone) is a powerful text editor with a customizable interface]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[这香吗？Scramble Cloud 终身永久 20TB 网盘 (支持 WebDAV / 适合长期备份)]]></title>
         <id>https://www.iplaysoft.com/?post_type=xpost&amp;p=6577</id>
         <link href="https://www.iplaysoft.com/p/scramble-cloud"/>
@@ -5760,6 +6865,36 @@ Skills Manager - 好用开源 AI 技能管理器 (多 Agent 共用 / 分类 / �
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[[NEW] CubicAdventurer v1.07]]></title>
+        <id>3154+1795944961</id>
+        <link href="https://www.portablefreeware.com/?id=3154&amp;ts=1795944961"/>
+        <updated>2026-11-29T09:36:01.000Z</updated>
+        <summary type="html"><![CDATA[CubicAdventurer is a revival of the long-abandoned CubicExplorer, an extremely customizable Windows file manager created by Marko Savolainen]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] iDailyDiary Free v4.52]]></title>
+        <id>219+1795943748</id>
+        <link href="https://www.portablefreeware.com/?id=219&amp;ts=1795943748"/>
+        <updated>2026-11-29T09:15:48.000Z</updated>
+        <summary type="html"><![CDATA[iDailyDiary Free is a program tailored for taking daily notes, creating a journal, putting your thoughts into writing etc]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] DesktopOK v12.88]]></title>
+        <id>1692+1795943717</id>
+        <link href="https://www.portablefreeware.com/?id=1692&amp;ts=1795943717"/>
+        <updated>2026-11-29T09:15:17.000Z</updated>
+        <summary type="html"><![CDATA[DesktopOK contains a host of beneficial Windows interface tweaks]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[GTA 6 最新 PC 移植版完整版下载！这游戏神作终于能在电脑玩了 (附教程)]]></title>
         <id>https://www.iplaysoft.com/?p=6659</id>
         <link href="https://www.iplaysoft.com/gta6-pc.html"/>
@@ -5780,6 +6915,26 @@ Ryujinx 龙神模拟器复活版 - 免费在电脑 Mac 上玩任天堂 Switch �
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[[UPDATE] Imagine v2.8.2]]></title>
+        <id>1819+1795857903</id>
+        <link href="https://www.portablefreeware.com/?id=1819&amp;ts=1795857903"/>
+        <updated>2026-11-28T09:25:03.000Z</updated>
+        <summary type="html"><![CDATA[Imagine is a feature-rich image viewer with basic graphics and animation edit features]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] ScummVM v2026.4.0]]></title>
+        <id>3112+1795817498</id>
+        <link href="https://www.portablefreeware.com/?id=3112&amp;ts=1795817498"/>
+        <updated>2026-11-27T22:11:38.000Z</updated>
+        <summary type="html"><![CDATA[ScummVM is an open-source platform that enables users to play classic adventure and RPG games]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[PVE 9.3 (Proxmox VE) 虚拟机系统 - 开源免费！同时安装运行多个不同操作系统]]></title>
         <id>https://www.iplaysoft.com/?p=5927</id>
         <link href="https://www.iplaysoft.com/pve.html"/>
@@ -5797,6 +6952,26 @@ Fedora 43 正式版镜像下载 - 更新快 / 软件包版本新 / 开放的 Lin
 异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]></summary>
         <author>
             <name>X-Force</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] AutoHideDesktopIcons v7.17]]></title>
+        <id>2106+1795754614</id>
+        <link href="https://www.portablefreeware.com/?id=2106&amp;ts=1795754614"/>
+        <updated>2026-11-27T04:43:34.000Z</updated>
+        <summary type="html"><![CDATA[AutoHideDesktopIcons allows you to hide/unhide all desktop icons after a preset time]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] PDFsam Basic v6.0.11]]></title>
+        <id>3045+1795754574</id>
+        <link href="https://www.portablefreeware.com/?id=3045&amp;ts=1795754574"/>
+        <updated>2026-11-27T04:42:54.000Z</updated>
+        <summary type="html"><![CDATA[PDFsam Basic lets you split, merge, and extract pages, as well as rotate and mix PDF files]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
         </author>
     </entry>
     <entry>
@@ -5832,6 +7007,46 @@ Ryujinx 龙神模拟器复活版 - 免费在电脑 Mac 上玩任天堂 Switch �
 异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]></summary>
         <author>
             <name>X-Force</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] DiskGenius Free v6.3.0.1909]]></title>
+        <id>3021+1795678352</id>
+        <link href="https://www.portablefreeware.com/?id=3021&amp;ts=1795678352"/>
+        <updated>2026-11-26T07:32:32.000Z</updated>
+        <summary type="html"><![CDATA[DiskGenius is full-featured partition manager, which is designed to optimize disk usage for Windows users]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Google Chrome Portable v158.0.8127.89]]></title>
+        <id>2074+1795676268</id>
+        <link href="https://www.portablefreeware.com/?id=2074&amp;ts=1795676268"/>
+        <updated>2026-11-26T06:57:48.000Z</updated>
+        <summary type="html"><![CDATA[[url=https://www]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] MZCacheView v2.25]]></title>
+        <id>1376+1795675690</id>
+        <link href="https://www.portablefreeware.com/?id=1376&amp;ts=1795675690"/>
+        <updated>2026-11-26T06:48:10.000Z</updated>
+        <summary type="html"><![CDATA[MZCacheView reads the cache folder of Firefox/Mozilla/Netscape Web browsers and displays the list of all files currently stored in the cache]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Agent Ransack Lite v2022 Build 3569]]></title>
+        <id>3006+1795622171</id>
+        <link href="https://www.portablefreeware.com/?id=3006&amp;ts=1795622171"/>
+        <updated>2026-11-25T15:56:11.000Z</updated>
+        <summary type="html"><![CDATA[Agent Ransack (aka File Locator) Lite looks for files and file contents on your PC or network drives, with filters for dates and size]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
         </author>
     </entry>
     <entry>
@@ -5875,6 +7090,36 @@ i笛云听写 - 主打免费的音频录音转文字 APP 应用 (支持苹果安
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[[UPDATE] Tablacus Explorer v26.10.13]]></title>
+        <id>2781+1795580083</id>
+        <link href="https://www.portablefreeware.com/?id=2781&amp;ts=1795580083"/>
+        <updated>2026-11-25T04:14:43.000Z</updated>
+        <summary type="html"><![CDATA[Tablacus Explorer is a quad-pane file manager that supports tabs, mouse gestures, favorites, filters and different view styles]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[NEW] Makagiga v6.36]]></title>
+        <id>3153+1795579562</id>
+        <link href="https://www.portablefreeware.com/?id=3153&amp;ts=1795579562"/>
+        <updated>2026-11-25T04:06:02.000Z</updated>
+        <summary type="html"><![CDATA[Makagiga™ is an open-source, easy-to-use, portable application for doing a variety of tasks, such as todo listing, text editing, or RSS reading]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] ocenaudio v3.22.3]]></title>
+        <id>2799+1795541553</id>
+        <link href="https://www.portablefreeware.com/?id=2799&amp;ts=1795541553"/>
+        <updated>2026-11-24T17:32:33.000Z</updated>
+        <summary type="html"><![CDATA[ocenaudio is a fast and easy audio editor and recorder that supports most audio formats]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[最新 Parallels Desktop 27 虚拟机激活码史低！在 Mac 上流畅运行 Win11 系统和软件]]></title>
         <id>https://www.iplaysoft.com/?p=6595</id>
         <link href="https://www.iplaysoft.com/pd27.html"/>
@@ -5910,6 +7155,56 @@ VirtualBox 7.2 最新虚拟机软件下载 - 免费开源跨平台 (支持 Win/M
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[[UPDATE] ChromeCacheView v2.55]]></title>
+        <id>1593+1795494822</id>
+        <link href="https://www.portablefreeware.com/?id=1593&amp;ts=1795494822"/>
+        <updated>2026-11-24T04:33:42.000Z</updated>
+        <summary type="html"><![CDATA[ChromeCacheView reads the cache folder of Chromium-based Web browsers, displaying a list of files currently stored]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] OneLoupe v6.36]]></title>
+        <id>1698+1795494776</id>
+        <link href="https://www.portablefreeware.com/?id=1698&amp;ts=1795494776"/>
+        <updated>2026-11-24T04:32:56.000Z</updated>
+        <summary type="html"><![CDATA[OneLoupe is an easy-to-use zoom/magnify program with options for zooming or via hotkey]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Quick Access Popup v12.4.3]]></title>
+        <id>2765+1795453562</id>
+        <link href="https://www.portablefreeware.com/?id=2765&amp;ts=1795453562"/>
+        <updated>2026-11-23T17:06:02.000Z</updated>
+        <summary type="html"><![CDATA[Quick Access Popup (QAP) lets you move like a breeze between your frequently used folders, documents, applications, webpages etc]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Executor v2.5.3]]></title>
+        <id>1308+1795453193</id>
+        <link href="https://www.portablefreeware.com/?id=1308&amp;ts=1795453193"/>
+        <updated>2026-11-23T16:59:53.000Z</updated>
+        <summary type="html"><![CDATA[Executor is a program launcher and functions as a very customizable replacement for the Windows Run tool]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Quick Clipboard Editor v3.4.3.0]]></title>
+        <id>3091+1795453121</id>
+        <link href="https://www.portablefreeware.com/?id=3091&amp;ts=1795453121"/>
+        <updated>2026-11-23T16:58:41.000Z</updated>
+        <summary type="html"><![CDATA[Quick Clipboard Editor (QCE) not only helps maintain a history of text copied to the clipboard, it also allows you to make quick edits to the text directory]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[DediRock 白菜低价 VPS 黑五促销开启！主打便宜/大硬盘的美国服务器]]></title>
         <id>https://www.iplaysoft.com/?post_type=xpost&amp;p=6653</id>
         <link href="https://www.iplaysoft.com/p/dedirock"/>
@@ -5923,6 +7218,36 @@ DediRock 优惠码：1……
 异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]></summary>
         <author>
             <name>X-Force</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] MKVToolNix v104.0]]></title>
+        <id>3004+1795408832</id>
+        <link href="https://www.portablefreeware.com/?id=3004&amp;ts=1795408832"/>
+        <updated>2026-11-23T04:40:32.000Z</updated>
+        <summary type="html"><![CDATA[MKVToolnix is a freeware utility that allows you to create, alter, inspect audio and video files]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] OnlyStopWatch v6.66]]></title>
+        <id>1931+1795408812</id>
+        <link href="https://www.portablefreeware.com/?id=1931&amp;ts=1795408812"/>
+        <updated>2026-11-23T04:40:12.000Z</updated>
+        <summary type="html"><![CDATA[OnlyStopWatch is a simple time monitor that includes a stop-watch and countdown timer]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Audacious Portable v4.6.2]]></title>
+        <id>3093+1795364916</id>
+        <link href="https://www.portablefreeware.com/?id=3093&amp;ts=1795364916"/>
+        <updated>2026-11-22T16:28:36.000Z</updated>
+        <summary type="html"><![CDATA[[url=https://audacious-media-player]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
         </author>
     </entry>
     <entry>
@@ -5941,6 +7266,123 @@ RackNerd 黑五 VPS 促销
 异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]></summary>
         <author>
             <name>X-Force</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Windows System Control Center v10.0.5.2]]></title>
+        <id>1666+1795280249</id>
+        <link href="https://www.portablefreeware.com/?id=1666&amp;ts=1795280249"/>
+        <updated>2026-11-21T16:57:29.000Z</updated>
+        <summary type="html"><![CDATA[Windows System Control Center (WSCC) allows you to install, update, execute and organize the utilities from various system utility suites]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Sandboxie Plus v1.19.1]]></title>
+        <id>3129+1795280163</id>
+        <link href="https://www.portablefreeware.com/?id=3129&amp;ts=1795280163"/>
+        <updated>2026-11-21T16:56:03.000Z</updated>
+        <summary type="html"><![CDATA[Sandboxie Plus is an OS-level virtualization solution]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] OBS Studio v33.0.3]]></title>
+        <id>2962+1795274461</id>
+        <link href="https://www.portablefreeware.com/?id=2962&amp;ts=1795274461"/>
+        <updated>2026-11-21T15:21:01.000Z</updated>
+        <summary type="html"><![CDATA[Open Broadcaster Software (OBS) Studio is a powerful and flexible screen recording and screencasting tool]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[NEW] Xelitan FTP Client 1.0]]></title>
+        <id>3151+1795239362</id>
+        <link href="https://www.portablefreeware.com/?id=3151&amp;ts=1795239362"/>
+        <updated>2026-11-21T05:36:02.000Z</updated>
+        <summary type="html"><![CDATA[Xelitan FTP Client:
+- FTP/SFTP/FTPS protocol support
+- multiple connections
+- saves/loads server connection details safely
+- option to limit transfer speeds
+- tabbed interface
+- no ads
+- full version]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] 12-Ants v7.11]]></title>
+        <id>2204+1795231473</id>
+        <link href="https://www.portablefreeware.com/?id=2204&amp;ts=1795231473"/>
+        <updated>2026-11-21T03:24:33.000Z</updated>
+        <summary type="html"><![CDATA[12-Ants or more for your desktop]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] 4ur-Windows-8-Mouse-Balls v4.94]]></title>
+        <id>2234+1795231449</id>
+        <link href="https://www.portablefreeware.com/?id=2234&amp;ts=1795231449"/>
+        <updated>2026-11-21T03:24:09.000Z</updated>
+        <summary type="html"><![CDATA[4ur-Windows-8-Mouse-Balls generates 8 or more balls to follow the mouse pointer on your windows desktop]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Run-Command v6.44]]></title>
+        <id>2402+1795169458</id>
+        <link href="https://www.portablefreeware.com/?id=2402&amp;ts=1795169458"/>
+        <updated>2026-11-20T10:10:58.000Z</updated>
+        <summary type="html"><![CDATA[Run-Command improves on the standard Windows Run tool with the ability to run programs as administrator, command favorites and more]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] IsMyHdOK v4.64]]></title>
+        <id>2610+1795152740</id>
+        <link href="https://www.portablefreeware.com/?id=2610&amp;ts=1795152740"/>
+        <updated>2026-11-20T05:32:20.000Z</updated>
+        <summary type="html"><![CDATA[IsMyHdOK is a small program to easily check the performance of a Windows Volume (e]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] MultiClipBoardSlots v3.63]]></title>
+        <id>2843+1795152717</id>
+        <link href="https://www.portablefreeware.com/?id=2843&amp;ts=1795152717"/>
+        <updated>2026-11-20T05:31:57.000Z</updated>
+        <summary type="html"><![CDATA[MultiClipBoardSlots allows you to extend the Clipboard for up to 10 clipboard storage slots to easily insert text, images and other objects between the programs via freely selectable Windows shortcut]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] ThisIsMyFile v4.55]]></title>
+        <id>2877+1795152691</id>
+        <link href="https://www.portablefreeware.com/?id=2877&amp;ts=1795152691"/>
+        <updated>2026-11-20T05:31:31.000Z</updated>
+        <summary type="html"><![CDATA[ThisIsMyFile is a program for unlocking protected files or folders]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] GPU-Z v2.72.0]]></title>
+        <id>1417+1795109200</id>
+        <link href="https://www.portablefreeware.com/?id=1417&amp;ts=1795109200"/>
+        <updated>2026-11-19T17:26:40.000Z</updated>
+        <summary type="html"><![CDATA[GPU-Z is a lightweight system utility designed to provide vital information about your video card and graphics processor]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
         </author>
     </entry>
     <entry>
@@ -5979,6 +7421,116 @@ QQ 输入法 - 腾讯免费干净高效的五笔拼音输入法 (手机版/Win/A
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[[UPDATE] Unicodia v3.3.0]]></title>
+        <id>3102+1795079112</id>
+        <link href="https://www.portablefreeware.com/?id=3102&amp;ts=1795079112"/>
+        <updated>2026-11-19T09:05:12.000Z</updated>
+        <summary type="html"><![CDATA[Unicodia is a simple Unicode encyclopedia and replacement for Character Map]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] FreeCAD v1.1.4]]></title>
+        <id>3067+1795064787</id>
+        <link href="https://www.portablefreeware.com/?id=3067&amp;ts=1795064787"/>
+        <updated>2026-11-19T05:06:27.000Z</updated>
+        <summary type="html"><![CDATA[FreeCAD is an parametric 3D modeler that lets you sketch geometry-constrained 2D shapes and use them as a base to build 3D objects]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] GSplit v4.0.0]]></title>
+        <id>20+1795028294</id>
+        <link href="https://www.portablefreeware.com/?id=20&amp;ts=1795028294"/>
+        <updated>2026-11-18T18:58:14.000Z</updated>
+        <summary type="html"><![CDATA[GSplit is a versatile file-splitter that can split a large file into multiple parts based on user-specified parameters]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] RisohEditor v6.2.4]]></title>
+        <id>3066+1795027255</id>
+        <link href="https://www.portablefreeware.com/?id=3066&amp;ts=1795027255"/>
+        <updated>2026-11-18T18:40:55.000Z</updated>
+        <summary type="html"><![CDATA[RisohEditor is a resource editor for Win32 development]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] qTox v1.18.6]]></title>
+        <id>2755+1795019088</id>
+        <link href="https://www.portablefreeware.com/?id=2755&amp;ts=1795019088"/>
+        <updated>2026-11-18T16:24:48.000Z</updated>
+        <summary type="html"><![CDATA[qTox is an easy, secure instant messaging and VoIP client for the distributed [url=https://tox]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Shotcut v26.11.15]]></title>
+        <id>3049+1794997735</id>
+        <link href="https://www.portablefreeware.com/?id=3049&amp;ts=1794997735"/>
+        <updated>2026-11-18T10:28:55.000Z</updated>
+        <summary type="html"><![CDATA[Shotcut is a non-linear video editor with wide format support, a customizable interface, and support for a variety of connections and devices]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Bitvise SSH Client v9.69]]></title>
+        <id>1982+1794997662</id>
+        <link href="https://www.portablefreeware.com/?id=1982&amp;ts=1794997662"/>
+        <updated>2026-11-18T10:27:42.000Z</updated>
+        <summary type="html"><![CDATA[Bitvise SSH Client (formerly Tunnelier) is a fast, secure FTP and terminal client with a variety of tunnel options to create secure connections, similar to a VPN]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] WizTree v4.34]]></title>
+        <id>2360+1794932778</id>
+        <link href="https://www.portablefreeware.com/?id=2360&amp;ts=1794932778"/>
+        <updated>2026-11-17T16:26:18.000Z</updated>
+        <summary type="html"><![CDATA[WizTree is a very fast disk space analyzer and search tool, scanning a single folder or your entire hard drive quickly and showing those files and folders using the most disk space]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] ColorConsole v7.47]]></title>
+        <id>1960+1794932458</id>
+        <link href="https://www.portablefreeware.com/?id=1960&amp;ts=1794932458"/>
+        <updated>2026-11-17T16:20:58.000Z</updated>
+        <summary type="html"><![CDATA[ColorConsole is an enhanced console with changeable font, style and color]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] Rufus v4.16]]></title>
+        <id>2253+1794932342</id>
+        <link href="https://www.portablefreeware.com/?id=2253&amp;ts=1794932342"/>
+        <updated>2026-11-17T16:19:02.000Z</updated>
+        <summary type="html"><![CDATA[Rufus, or Reliable USB Formatting Utility (with Source), is a small and fast utility that helps create bootable external drives, such as USB keys/pendrives, memory sticks etc]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] FileZilla v3.72.1]]></title>
+        <id>9+1794847502</id>
+        <link href="https://www.portablefreeware.com/?id=9&amp;ts=1794847502"/>
+        <updated>2026-11-16T16:45:02.000Z</updated>
+        <summary type="html"><![CDATA[FileZilla is a fast and reliable FTP client, including secure options SFTP and TLS]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[比 IDM 快 5 倍的平替？免费开源下载器 MDM (支持 BT 磁力/视频嗅探/跨平台Mac)]]></title>
         <id>https://www.iplaysoft.com/?p=6646</id>
         <link href="https://www.iplaysoft.com/mdm.html"/>
@@ -5996,6 +7548,36 @@ Photon - 开箱即用的免配置 Aria2 免费开源下载软件利器 (替代�
 异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]></summary>
         <author>
             <name>X-Force</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] PortableApps.com Platform v30.6.2]]></title>
+        <id>1056+1794803486</id>
+        <link href="https://www.portablefreeware.com/?id=1056&amp;ts=1794803486"/>
+        <updated>2026-11-16T04:31:26.000Z</updated>
+        <summary type="html"><![CDATA[PortableApps]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] CrystalDiskInfo v9.9.5]]></title>
+        <id>1441+1794761084</id>
+        <link href="https://www.portablefreeware.com/?id=1441&amp;ts=1794761084"/>
+        <updated>2026-11-15T16:44:44.000Z</updated>
+        <summary type="html"><![CDATA[CrystalDiskInfo monitors disk health status and temperature, monitoring/graphing of S]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[UPDATE] WinPing v2.92]]></title>
+        <id>2199+1794715383</id>
+        <link href="https://www.portablefreeware.com/?id=2199&amp;ts=1794715383"/>
+        <updated>2026-11-15T04:03:03.000Z</updated>
+        <summary type="html"><![CDATA[WinPing checks the connection in the local network or in the Internet]]></summary>
+        <author>
+            <name>The Portable Freeware Collection</name>
         </author>
     </entry>
 </feed>
